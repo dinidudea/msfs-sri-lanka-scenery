@@ -69,6 +69,12 @@ Report exact test coordinates / ICAO code and cell IDs so the user can verify in
 
 ---
 
-## 3. Windows / PowerShell Rules
+## 3. Active Development: Live Blender Workflow
+- During active 3D scenery development, keep Blender (`C:\X\blender\blender.exe`) open with the active area's assembled `.blend` preview (e.g., `grid/.cache/barberyn_island_preview.blend`) so the maintainer can visually inspect and manually edit models.
+- Launch Blender as a persistent daemon (`IsDaemon: true`) so non-daemon command cleanup never closes the user's window, and never kill an already-running Blender session while the user may have unsaved manual edits.
+
+---
+
+## 4. Windows / PowerShell Rules
 - Never run inline `python -c "..."` or piped Python in PowerShell; execute `.py` files directly.
 - Never assume POSIX shell chaining (`&&` / `||`); use `;` and check `$LASTEXITCODE`.

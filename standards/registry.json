@@ -29,41 +29,50 @@
       "applies_to": ["road", "expressway", "rail", "bridge"],
       "approved_at": null
     },
+    "lighthouses": {
+      "id": "lighthouses",
+      "title": "Lighthouses & Maritime Navigation Aids",
+      "file": "standards/lighthouses.md",
+      "status": "approved",
+      "version": "1.0.0",
+      "applies_to": ["lighthouse", "beacon", "maritime-aid"],
+      "approved_at": "2026-12-14T06:50:00Z"
+    },
     "landmarks-and-pois": {
       "id": "landmarks-and-pois",
       "title": "Custom 3D Landmarks, POIs & Buildings",
       "file": "standards/landmarks-and-pois.md",
-      "status": "draft",
-      "version": "0.1.0",
+      "status": "approved",
+      "version": "1.0.0",
       "applies_to": ["landmark", "building", "poi"],
-      "approved_at": null
+      "approved_at": "2026-12-14T06:50:00Z"
     },
     "aerial-imagery": {
       "id": "aerial-imagery",
       "title": "Custom Aerial & Satellite Orthophotos (.cgl)",
       "file": "standards/aerial-imagery.md",
-      "status": "draft",
-      "version": "0.1.0",
+      "status": "approved",
+      "version": "1.0.0",
       "applies_to": ["aerial", "orthophoto", "cgl"],
-      "approved_at": null
+      "approved_at": "2026-12-14T06:50:00Z"
     },
     "terrain-and-dem": {
       "id": "terrain-and-dem",
       "title": "Elevation Mesh (DEM), Coastlines & Terraforming",
       "file": "standards/terrain-and-dem.md",
-      "status": "draft",
-      "version": "0.1.0",
+      "status": "approved",
+      "version": "1.0.0",
       "applies_to": ["dem", "terrain", "terraforming", "coastline"],
-      "approved_at": null
+      "approved_at": "2026-12-14T06:50:00Z"
     },
     "vegetation-and-water": {
       "id": "vegetation-and-water",
       "title": "Biomes, Vegetation, Tanks/Wewas & Water Masks",
       "file": "standards/vegetation-and-water.md",
-      "status": "draft",
-      "version": "0.1.0",
+      "status": "approved",
+      "version": "1.0.0",
       "applies_to": ["vegetation", "water", "lake", "river", "lagoon"],
-      "approved_at": null
+      "approved_at": "2026-12-14T06:50:00Z"
     }
   }
 }

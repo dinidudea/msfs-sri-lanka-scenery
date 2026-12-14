@@ -365,6 +365,19 @@
       "row": 440,
       "col": 163,
       "sector_id": "S_08_03"
+    },
+    {
+      "id": "BARBERYN_ISLAND",
+      "name": "Barberyn Island (Beruwala Lighthouse)",
+      "type": "landmark",
+      "icao": null,
+      "lat": 6.463344,
+      "lon": 79.968327,
+      "default_radius_km": 1.0,
+      "cell_id": "LK_R068_C135",
+      "row": 68,
+      "col": 135,
+      "sector_id": "S_01_02"
     }
   ]
 }

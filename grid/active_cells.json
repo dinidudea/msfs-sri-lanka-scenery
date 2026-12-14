@@ -1,5 +1,32 @@
 {
   "schema_version": "1.0.0",
   "description": "Registry of grid cells with authored scenery (populated on demand).",
-  "cells": {}
+  "cells": {
+    "LK_R068_C135": {
+      "row": 68,
+      "col": 135,
+      "status": "published",
+      "categories": [
+        "lighthouses",
+        "landmarks-and-pois",
+        "terrain-and-dem",
+        "vegetation-and-water",
+        "aerial-imagery"
+      ],
+      "notes": "Barberyn Island Lighthouse, colonial compound, vegetation/terrain polygons, and ZL20 aerial imagery (v0)",
+      "updated_at": "2026-12-14T08:01:34.103629+00:00"
+    },
+    "LK_R068_C136": {
+      "row": 68,
+      "col": 136,
+      "status": "published",
+      "categories": [
+        "landmarks-and-pois",
+        "vegetation-and-water",
+        "aerial-imagery"
+      ],
+      "notes": "Barberyn Island SE boat landing house, stone jetty, and ZL20 aerial imagery (v0)",
+      "updated_at": "2026-12-14T08:01:34.200521+00:00"
+    }
+  }
 }

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FSData version="9.0">
+  <!-- Exclusion rectangle clearing autogen buildings over Barberyn Island -->
+  <ExclusionRectangle
+      displayName="Barberyn Island Autogen Exclusion"
+      latitudeMinimum="6.462000"
+      latitudeMaximum="6.464100"
+      longitudeMinimum="79.967800"
+      longitudeMaximum="79.970400"
+      excludeAllObjects="FALSE"
+      excludeGenericBuildingObjects="TRUE"
+      excludeLibraryObjects="TRUE" />
+
+  <!-- Lighthouse compound pad: clear stray autogen & gently feather plateau -->
+  <Polygon displayName="Barberyn Lighthouse Compound Pad" altitude="12.000000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{51BEFF41-EBA3-5761-A0CA-4E2D0011125A}"/>
+    <Attribute name="FlattenFalloff" guid="{5548FDB5-2267-4328-8E6F-FD0A45ADEC8F}" type="FLOAT32" value="25.000000"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+    <Vertex lat="6.463870" lon="79.968250"/>
+    <Vertex lat="6.463870" lon="79.968610"/>
+    <Vertex lat="6.463280" lon="79.968610"/>
+    <Vertex lat="6.463280" lon="79.968250"/>
+  </Polygon>
+
+  <!-- SE Boat Landing clearing: keep jetty & landing house clear of trees -->
+  <Polygon displayName="Barberyn SE Boat Landing Clearing">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{FA4E82C5-4271-599D-AB67-C72DE83B5F58}"/>
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+    <Vertex lat="6.462660" lon="79.969850"/>
+    <Vertex lat="6.462660" lon="79.970300"/>
+    <Vertex lat="6.462440" lon="79.970300"/>
+    <Vertex lat="6.462440" lon="79.969850"/>
+  </Polygon>
+
+  <!-- Coastal tropical/coconut palm canopy framing the tower & island ridge -->
+  <Polygon displayName="Barberyn Coastal Palm Canopy">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{95CF1010-A6EB-5FEE-A1FC-6981D5BC6791}"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="115"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="40"/>
+    <Vertex lat="6.463800" lon="79.967700"/>
+    <Vertex lat="6.464250" lon="79.968900"/>
+    <Vertex lat="6.463450" lon="79.970050"/>
+    <Vertex lat="6.462000" lon="79.969750"/>
+    <Vertex lat="6.462100" lon="79.968200"/>
+  </Polygon>
+
+  <SceneryObject displayName="Barberyn Lighthouse" instanceId="{5F771F20-AD37-54D4-A61B-AACDDE9F7B9D}" lat="6.463344" lon="79.968327" alt="0.000" pitch="0.0" bank="0.0" heading="0.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{2194D510-16DA-5A1D-B60E-B31BF1174E0A}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Keeper Quarters Main" instanceId="{57997A7D-194A-57AD-9A3A-FCEA3CB6A290}" lat="6.463534" lon="79.968353" alt="0.000" pitch="0.0" bank="0.0" heading="0.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{E52A9E00-E574-59A3-B6C6-ECA3DE4DEFDA}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Keeper Quarters East (Clay Roof)" instanceId="{D010BE4C-FAB2-5753-92DE-5BDD3434580C}" lat="6.463562" lon="79.968538" alt="0.000" pitch="0.0" bank="0.0" heading="0.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{7D6959CC-BE9F-526B-A91C-1E767514F2C4}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Keeper Quarters North" instanceId="{F944B6D3-9953-54D8-A20A-9065A045AAC8}" lat="6.463681" lon="79.968440" alt="0.000" pitch="0.0" bank="0.0" heading="0.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{2D8410C5-599D-578D-BC97-6973B946586E}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Lighthouse Entry Annex" instanceId="{AD63DD55-1944-538E-8049-8422B072FD88}" lat="6.463375" lon="79.968402" alt="0.000" pitch="0.0" bank="0.0" heading="0.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{D462B6FC-3C1D-57B3-A19C-A7D2C91DB0FD}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Compound Store Annex" instanceId="{0B650713-4E39-5BD9-87D3-2D24FE3700A3}" lat="6.463498" lon="79.968463" alt="0.000" pitch="0.0" bank="0.0" heading="0.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{3180640A-B1D1-52F8-9FD3-1E0339EF880D}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="North Compound Pavilion" instanceId="{1B74485C-37F5-551B-9945-D8CBDFD08E26}" lat="6.463830" lon="79.968469" alt="0.000" pitch="0.0" bank="0.0" heading="35.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{CF93A827-ABCA-5FFE-8819-028AFE1EB7A7}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="SE Boat Landing House and Jetty" instanceId="{0B487CD9-30D1-5516-AE8A-C76B39AE38F9}" lat="6.462552" lon="79.970013" alt="0.000" pitch="0.0" bank="0.0" heading="0.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{FDCF6D10-DA26-521D-843B-A8877B2F46D6}" scale="1.000"/>
+  </SceneryObject>
+
+  <!-- In-Sim & World Map POI Marker -->
+  <LandmarkLocation instanceId="{C3FC96D9-77F1-50E0-A5D5-B0CDB8A3748F}" displayName="Barberyn Island Lighthouse" lat="6.463344" lon="79.968327" alt="46.000" name="Barberyn Island Lighthouse" type="POI" offset="12.0" owner="dinidu"/>
+</FSData>

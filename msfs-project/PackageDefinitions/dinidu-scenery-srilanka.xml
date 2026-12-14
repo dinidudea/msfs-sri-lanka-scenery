@@ -21,9 +21,6 @@
 			<AssetDir>PackageSources\ContentInfo\dinidu-scenery-srilanka</AssetDir>
 			<OutputDir>ContentInfo\dinidu-scenery-srilanka</OutputDir>
 		</AssetGroup>
-		<!--
-		Reference AssetGroup templates — uncomment each block once real assets are authored in PackageSources/:
-
 		<AssetGroup Name="srilanka-modellib">
 			<Type>ModelLib</Type>
 			<Flags>
@@ -32,16 +29,6 @@
 			<AssetDir>PackageSources\modelLib</AssetDir>
 			<OutputDir>scenery\dinidu-srilanka\modelLib</OutputDir>
 		</AssetGroup>
-
-		<AssetGroup Name="srilanka-materials">
-			<Type>MaterialLib</Type>
-			<Flags>
-				<FSXCompatibility>false</FSXCompatibility>
-			</Flags>
-			<AssetDir>PackageSources\materials</AssetDir>
-			<OutputDir>MaterialLibs\dinidu-srilanka</OutputDir>
-		</AssetGroup>
-
 		<AssetGroup Name="srilanka-scenery">
 			<Type>BGL</Type>
 			<Flags>
@@ -50,15 +37,13 @@
 			<AssetDir>PackageSources\data</AssetDir>
 			<OutputDir>scenery\dinidu-srilanka</OutputDir>
 		</AssetGroup>
-
 		<AssetGroup Name="srilanka-cgl">
 			<Type>CGL</Type>
 			<Flags>
 				<FSXCompatibility>false</FSXCompatibility>
 			</Flags>
-			<AssetDir>PackageSources\CGL</AssetDir>
-			<OutputDir>CGL</OutputDir>
+			<AssetDir>PackageSources\CGL\</AssetDir>
+			<OutputDir>CGL\</OutputDir>
 		</AssetGroup>
-		-->
 	</AssetGroups>
 </AssetPackage>

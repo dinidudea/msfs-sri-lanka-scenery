@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{7D6959CC-BE9F-526B-A91C-1E767514F2C4}" version="1.1">
+  <LODS>
+    <LOD minSize="40" ModelFile="lk_r068_c135_barberyn_quarters_east_LOD0.gltf"/>
+    <LOD minSize="10" ModelFile="lk_r068_c135_barberyn_quarters_east_LOD1.gltf"/>
+    <LOD minSize="1" ModelFile="lk_r068_c135_barberyn_quarters_east_LOD2.gltf"/>
+  </LODS>
+</ModelInfo>

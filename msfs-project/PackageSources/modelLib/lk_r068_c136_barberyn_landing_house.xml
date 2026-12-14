@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{FDCF6D10-DA26-521D-843B-A8877B2F46D6}" version="1.1">
+  <LODS>
+    <LOD minSize="40" ModelFile="lk_r068_c136_barberyn_landing_house_LOD0.gltf"/>
+    <LOD minSize="10" ModelFile="lk_r068_c136_barberyn_landing_house_LOD1.gltf"/>
+    <LOD minSize="1" ModelFile="lk_r068_c136_barberyn_landing_house_LOD2.gltf"/>
+  </LODS>
+</ModelInfo>

@@ -4,6 +4,7 @@ updater/
 # Generated local caches and build outputs
 grid/.cache/
 msfs-project/Packages/
+msfs-project/PackagesMetadata/
 msfs-project/_PackageInt/
 /dist/
 /build/

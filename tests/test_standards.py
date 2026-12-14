@@ -24,10 +24,12 @@ class TestStandardsAndScaffold(unittest.TestCase):
             doc_path = REPO_ROOT / entry["file"]
             self.assertTrue(doc_path.is_file(), f"Missing standard file: {doc_path}")
 
-    def test_active_cells_is_initially_empty_and_valid(self) -> None:
+    def test_active_cells_is_valid_registry(self) -> None:
         active = json.loads((REPO_ROOT / "grid" / "active_cells.json").read_text(encoding="utf-8"))
         self.assertIsInstance(active["cells"], dict)
-        self.assertEqual(len(active["cells"]), 0)
+        for cid, entry in active["cells"].items():
+            self.assertRegex(cid, r"^LK_R\d{3}_C\d{3}$")
+            self.assertIn(entry["status"], {"planned", "wip", "built", "published"})
 
     def test_msfs_xml_scaffold_valid(self) -> None:
         proj_xml = REPO_ROOT / "msfs-project" / "dinidu-scenery-srilanka.xml"

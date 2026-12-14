@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{2194D510-16DA-5A1D-B60E-B31BF1174E0A}" version="1.1">
+  <LODS>
+    <LOD minSize="50" ModelFile="lk_r068_c135_barberyn_lighthouse_LOD0.gltf"/>
+    <LOD minSize="15" ModelFile="lk_r068_c135_barberyn_lighthouse_LOD1.gltf"/>
+    <LOD minSize="1" ModelFile="lk_r068_c135_barberyn_lighthouse_LOD2.gltf"/>
+  </LODS>
+</ModelInfo>

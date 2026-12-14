@@ -69,6 +69,7 @@ _SEED_PLACES: list[dict[str, Any]] = [
     {"id": "ADAMS_PEAK", "name": "Sri Pada (Adam's Peak)", "type": "landmark", "icao": None, "lat": 6.809643, "lon": 80.499388, "default_radius_km": 2.0},
     {"id": "DONDRA", "name": "Dondra Head Lighthouse", "type": "landmark", "icao": None, "lat": 5.920000, "lon": 80.590556, "default_radius_km": 1.0},
     {"id": "POINT_PEDRO", "name": "Point Pedro", "type": "landmark", "icao": None, "lat": 9.832500, "lon": 80.214722, "default_radius_km": 1.0},
+    {"id": "BARBERYN_ISLAND", "name": "Barberyn Island (Beruwala Lighthouse)", "type": "landmark", "icao": None, "lat": 6.463344, "lon": 79.968327, "default_radius_km": 1.0},
 ]
 
 
