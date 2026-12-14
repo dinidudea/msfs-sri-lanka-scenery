@@ -309,6 +309,128 @@ class GltfModelBuilder:
             np.array(idx, dtype=np.uint32),
         )
 
+    def add_canonical_stupa_dome(
+        self,
+        mat_idx: int,
+        shape: str,
+        radius: float,
+        y_base: float,
+        height: float | None = None,
+        rings: int = 28,
+        segments: int = 64,
+        center_x: float = 0.0,
+        center_z: float = 0.0,
+    ) -> None:
+        """
+        Add a Sri Lankan stupa Garbha dome conforming to one of the six canonical
+        shapes of the Vijayantha Potha:
+          - bubbulakara: true water-bubble hemisphere (H = R)
+          - dhanyakara:  paddy-heap conic-parabolic mound (H ≈ 0.92 R)
+          - ghantakara:  bell-shaped profile with gentle basal flare & waist (H ≈ 1.05 R)
+          - ghatakara:   pot-shaped convex belly tucked at base (H ≈ 0.95 R)
+          - padmakara:   lotus-bud dome with subtle basal lotus flutes (H ≈ 0.95 R)
+          - amalakara:   oblate ribbed nelli-fruit contour (H ≈ 0.78 R)
+        """
+        canon = shape.strip().lower()
+        default_heights = {
+            "bubbulakara": radius * 1.00,
+            "dhanyakara": radius * 0.92,
+            "ghantakara": radius * 1.05,
+            "ghatakara": radius * 0.95,
+            "padmakara": radius * 0.95,
+            "amalakara": radius * 0.78,
+        }
+        if canon not in default_heights:
+            raise ValueError(f"Unknown canonical stupa shape '{shape}'. Expected one of {sorted(default_heights)}")
+        dome_h = default_heights[canon] if height is None else height
+
+        def profile_ry(t: float, theta: float) -> tuple[float, float]:
+            t = max(0.0, min(1.0, t))
+            phi = t * (math.pi * 0.5)
+            if canon == "bubbulakara":
+                return radius * math.cos(phi), y_base + dome_h * math.sin(phi)
+            if canon == "dhanyakara":
+                r = radius * math.pow(max(0.0, 1.0 - math.pow(t, 1.65)), 0.58)
+                return r, y_base + dome_h * t
+            if canon == "ghantakara":
+                flare = 1.06 * math.exp(-5.0 * t) - 0.10 * math.exp(-16.0 * (t - 0.24) ** 2)
+                r = radius * math.cos(phi) * (0.94 + 0.08 * flare)
+                return max(0.0, r), y_base + dome_h * math.sin(phi)
+            if canon == "ghatakara":
+                belly = 1.0 + 0.14 * math.sin(math.pi * t) - 0.12 * (1.0 - t) ** 3
+                r = radius * math.cos(phi) * belly
+                return max(0.0, r), y_base + dome_h * math.sin(phi)
+            if canon == "padmakara":
+                petal = 1.0 + 0.035 * (1.0 - t) * math.cos(16.0 * theta)
+                r = radius * math.cos(phi) * petal
+                return max(0.0, r), y_base + dome_h * math.sin(phi)
+            # amalakara
+            ribs = 1.0 + 0.04 * math.sin(math.pi * t) * math.cos(12.0 * theta)
+            r = radius * math.cos(phi) * ribs
+            return max(0.0, r), y_base + dome_h * math.sin(phi)
+
+        pos: list[list[float]] = []
+        norm: list[list[float]] = []
+        uv: list[list[float]] = []
+        idx: list[int] = []
+        eps_t = 1e-3
+        eps_th = 1e-3
+
+        for i in range(rings + 1):
+            t = i / rings
+            for j in range(segments + 1):
+                u_frac = j / segments
+                theta = u_frac * 2.0 * math.pi
+                ca, sa = math.cos(theta), math.sin(theta)
+                r, y = profile_ry(t, theta)
+                x = center_x + r * ca
+                z = center_z + r * sa
+
+                # Numerical partial derivatives for smooth outward normals
+                t0, t1 = max(0.0, t - eps_t), min(1.0, t + eps_t)
+                r0, y0 = profile_ry(t0, theta)
+                r1, y1 = profile_ry(t1, theta)
+                dt_vec = np.array([(r1 - r0) * ca, y1 - y0, (r1 - r0) * sa], dtype=np.float64)
+
+                ra, ya = profile_ry(t, theta - eps_th)
+                rb, yb = profile_ry(t, theta + eps_th)
+                dth_vec = np.array(
+                    [
+                        rb * math.cos(theta + eps_th) - ra * math.cos(theta - eps_th),
+                        yb - ya,
+                        rb * math.sin(theta + eps_th) - ra * math.sin(theta - eps_th),
+                    ],
+                    dtype=np.float64,
+                )
+                n = np.cross(dth_vec, dt_vec)
+                n_len = float(np.linalg.norm(n))
+                if n_len < 1e-8 or t >= 1.0 - 1e-4:
+                    n = np.array([0.0, 1.0, 0.0], dtype=np.float64)
+                else:
+                    n = n / n_len
+                    if t < 0.999 and (n[0] * ca + n[2] * sa) < 0.0:
+                        n = -n
+
+                pos.append([x, y, z])
+                norm.append([float(n[0]), float(n[1]), float(n[2])])
+                uv.append([u_frac * 4.0, t * 2.0])
+
+        stride = segments + 1
+        for i in range(rings):
+            for j in range(segments):
+                a = i * stride + j
+                b = a + stride
+                c = a + 1
+                d = b + 1
+                idx.extend([a, b, c, c, b, d])
+
+        self.bucket(mat_idx).add_mesh(
+            np.array(pos, dtype=np.float32),
+            np.array(norm, dtype=np.float32),
+            np.array(uv, dtype=np.float32),
+            np.array(idx, dtype=np.uint32),
+        )
+
     def add_box(
         self,
         mat_idx: int,

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{2FE16276-3FFB-5AD4-BF29-CAF4573CD58E}" version="1.1">
+  <LODS>
+    <LOD minSize="45" ModelFile="lk_r277_c183_ruwanweli_north_pond_LOD0.gltf"/>
+    <LOD minSize="15" ModelFile="lk_r277_c183_ruwanweli_north_pond_LOD1.gltf"/>
+    <LOD minSize="1" ModelFile="lk_r277_c183_ruwanweli_north_pond_LOD2.gltf"/>
+  </LODS>
+</ModelInfo>

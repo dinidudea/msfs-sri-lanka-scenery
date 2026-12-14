@@ -14,12 +14,13 @@ Applies to all coastal and offshore lighthouses across Sri Lanka (e.g., Barberyn
 - **Ground Footprint & Compound:** OSM building footprints and high-resolution public aerial imagery.
 
 ## 3. Geometry, LOD & Texture Budget
-- **LODs:** 3 tiers in `<ModelInfo>` (`LOD0` `minSize="50"`, `LOD1` `minSize="15"`, `LOD2` `minSize="1"`).
+- **LODs:** 3 tiers in `<ModelInfo>` (`LOD0` `minSize="35"`, `LOD1` `minSize="8"`, `LOD2` `minSize="0"` so distant approaches from 5+ nm never drop the tower or beacon).
 - **Textures:** Up to `2048×2048` PBR (`_ALB.png`, `_COMP.png`, `_NORM.png`, plus `_EMISS.png` where windows/optics glow).
 - **Foundation Skirt:** Extend tower plinth `-2.5 m` below `y=0` to prevent floating on sloped cliff terrain.
 - **Working Beacon (`ASOBO_macro_light`):**
+  - Emit beacon `ASOBO_macro_light` nodes across **all 3 LODs (`LOD0..LOD2`)** so the light never pops off at distance transitions.
   - `day_night_cycle: true`
-  - Match real-world light character, color, and period (e.g., `Fl W 20s` via rotating beam at `0.05` rev/s + synchronized white lantern flash).
+  - Match real-world light character, color, and period (e.g., `Fl W 20s` via rotating beam at `3.0` RPM + synchronized white lantern flash).
 - **World Map / In-Sim POI:** Include `<LandmarkLocation type="POI" ...>` in the cell scenery XML.
 
 ## 4. MSFS 2020 & MSFS 2024 Compatibility Rules

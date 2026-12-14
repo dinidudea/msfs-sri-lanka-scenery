@@ -154,9 +154,9 @@ def build_lighthouse_model() -> dict[str, Any]:
     guid = _guid(base_name)
 
     lod_specs = [
-        (0, 50, 32, True),
-        (1, 15, 16, True),
-        (2, 1, 10, False),
+        (0, 35, 32, True),
+        (1, 8, 16, True),
+        (2, 0, 10, False),
     ]
     lods_xml: list[tuple[int, str]] = []
 
@@ -304,38 +304,37 @@ def build_lighthouse_model() -> dict[str, Any]:
             b.add_strut(9, (-0.55, 34.85, 0.0), (0.55, 34.85, 0.0), radius=0.02, segments=5)
             b.add_box(9, cx=-0.48, cy=34.85, cz=0.0, sx=0.22, sy=0.14, sz=0.03)
 
-        # Working Fl W 20s maritime beacon (LOD0 only to avoid duplicate macro lights across LODs)
-        if lod_idx == 0:
-            b.add_light(
-                MacroLightDef(
-                    name="Barberyn_Beacon_Rotating_Beam",
-                    translation=(0.0, 30.7, 0.0),
-                    color=(1.0, 0.97, 0.86),
-                    intensity=1800.0,
-                    cone_angle=16.0,
-                    has_simmetry=False,
-                    flash_frequency=0.0,
-                    flash_duration=0.0,
-                    flash_phase=0.0,
-                    rotation_speed=3.0,  # 3 RPM -> 20s sweep
-                    day_night_cycle=True,
-                )
+        # Working Fl W 20s maritime beacon emitted on ALL LODs so it remains visible from 5+ nm
+        b.add_light(
+            MacroLightDef(
+                name="Barberyn_Beacon_Rotating_Beam",
+                translation=(0.0, 30.7, 0.0),
+                color=(1.0, 0.97, 0.86),
+                intensity=3200.0,
+                cone_angle=24.0,
+                has_simmetry=False,
+                flash_frequency=0.0,
+                flash_duration=0.0,
+                flash_phase=0.0,
+                rotation_speed=3.0,  # 3 RPM -> 20s sweep
+                day_night_cycle=True,
             )
-            b.add_light(
-                MacroLightDef(
-                    name="Barberyn_Beacon_Flash_Core",
-                    translation=(0.0, 30.7, 0.0),
-                    color=(1.0, 0.98, 0.90),
-                    intensity=650.0,
-                    cone_angle=360.0,
-                    has_simmetry=True,
-                    flash_frequency=3.0,  # 3 flashes/min -> Fl W 20s
-                    flash_duration=0.6,
-                    flash_phase=0.0,
-                    rotation_speed=0.0,
-                    day_night_cycle=True,
-                )
+        )
+        b.add_light(
+            MacroLightDef(
+                name="Barberyn_Beacon_Flash_Core",
+                translation=(0.0, 30.7, 0.0),
+                color=(1.0, 0.98, 0.90),
+                intensity=1400.0,
+                cone_angle=360.0,
+                has_simmetry=True,
+                flash_frequency=3.0,  # 3 flashes/min -> Fl W 20s
+                flash_duration=0.7,
+                flash_phase=0.0,
+                rotation_speed=0.0,
+                day_night_cycle=True,
             )
+        )
 
         filename = f"{base_name}_LOD{lod_idx}.gltf"
         b.write(MODELLIB_DIR / filename)
@@ -463,8 +462,9 @@ def write_scenery_xml(guids: dict[str, str]) -> Path:
         '  <!-- Coastal tropical/coconut palm canopy framing the tower & island ridge -->',
         '  <Polygon displayName="Barberyn Coastal Palm Canopy">',
         f'    <Attribute name="UniqueGUID" guid="{{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}}" type="GUID" value="{_guid("poly_coastal_palms")}"/>',
-        '    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="115"/>',
-        '    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="40"/>',
+        '    <Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Palm_Tree"/>',
+        '    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="105"/>',
+        '    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="55"/>',
         '    <Vertex lat="6.463800" lon="79.967700"/>',
         '    <Vertex lat="6.464250" lon="79.968900"/>',
         '    <Vertex lat="6.463450" lon="79.970050"/>',

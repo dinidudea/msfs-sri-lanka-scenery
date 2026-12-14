@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{27AB4AD2-88AF-5B0E-9A39-0B2F83CA3F67}" version="1.1">
+  <LODS>
+    <LOD minSize="45" ModelFile="lk_r277_c183_ruwanweli_gate_LOD0.gltf"/>
+    <LOD minSize="15" ModelFile="lk_r277_c183_ruwanweli_gate_LOD1.gltf"/>
+    <LOD minSize="1" ModelFile="lk_r277_c183_ruwanweli_gate_LOD2.gltf"/>
+  </LODS>
+</ModelInfo>

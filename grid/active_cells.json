@@ -27,6 +27,34 @@
       ],
       "notes": "Barberyn Island SE boat landing house, stone jetty, and ZL20 aerial imagery (v0)",
       "updated_at": "2026-12-14T08:01:34.200521+00:00"
+    },
+    "LK_R277_C183": {
+      "row": 277,
+      "col": 183,
+      "status": "published",
+      "categories": [
+        "chaityas",
+        "landmarks-and-pois",
+        "terrain-and-dem",
+        "vegetation-and-water",
+        "aerial-imagery"
+      ],
+      "notes": "Ruwanweli Maha Seya stupa, Salapatala Maluwa, 344-elephant Eth Paura, corner chaityas, gates, Dhathu Mandiraya, North Pond and ZL20 aerial (v1)",
+      "updated_at": "2026-12-14T17:38:34.944975+00:00"
+    },
+    "LK_R276_C183": {
+      "row": 276,
+      "col": 183,
+      "status": "published",
+      "categories": [
+        "chaityas",
+        "landmarks-and-pois",
+        "terrain-and-dem",
+        "vegetation-and-water",
+        "aerial-imagery"
+      ],
+      "notes": "Ruwanweli Maha Seya southern terrace, SW/SE corner chaityas, South Gate and ZL20 aerial (v1)",
+      "updated_at": "2026-12-14T17:38:35.037877+00:00"
     }
   }
 }

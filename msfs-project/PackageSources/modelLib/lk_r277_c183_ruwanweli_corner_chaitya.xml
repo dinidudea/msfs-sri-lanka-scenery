@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInfo guid="{10A6A29F-E05C-5003-8669-B3D3A7532DDF}" version="1.1">
+  <LODS>
+    <LOD minSize="45" ModelFile="lk_r277_c183_ruwanweli_corner_chaitya_LOD0.gltf"/>
+    <LOD minSize="15" ModelFile="lk_r277_c183_ruwanweli_corner_chaitya_LOD1.gltf"/>
+    <LOD minSize="1" ModelFile="lk_r277_c183_ruwanweli_corner_chaitya_LOD2.gltf"/>
+  </LODS>
+</ModelInfo>

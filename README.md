@@ -24,7 +24,7 @@ Download **[SriLankaSceneryInstaller.exe](https://github.com/dinidudea/msfs-sri-
 
 ### Option 2 — Manual Zip Install
 
-1. Download `dinidu-scenery-srilanka-v0.zip` from **[Latest Scenery Release](https://github.com/dinidudea/msfs-sri-lanka-scenery/releases/latest)**.
+1. Download `dinidu-scenery-srilanka-v1.zip` from **[Latest Scenery Release](https://github.com/dinidudea/msfs-sri-lanka-scenery/releases/latest)**.
 2. Extract the `dinidu-scenery-srilanka/` folder directly into your MSFS 2020 or MSFS 2024 `Community` folder.
 
 ---
@@ -35,7 +35,8 @@ Browse the full growing gallery with coordinates and in-game screenshots in **[L
 
 | # | Region / Landmark | Version | Pack Size | Grid Cells | Sim Compatibility | Highlights |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | **[Barberyn Island (Beruwala Lighthouse)](LOCATIONS.md#1-barberyn-island-beruwala-lighthouse)** | `v0` | ~20.9 MB | `LK_R068_C135`, `LK_R068_C136` | MSFS 2020, MSFS 2024 | 34 m Barberyn Island Lighthouse with `Fl W 20s` rotating/flashing beacon, 7 colonial/landing buildings, stone jetty, vegetation & terrain polygons, and ZL20 aerial imagery |
+| 1 | **[Barberyn Island (Beruwala Lighthouse)](LOCATIONS.md#1-barberyn-island-beruwala-lighthouse)** | `v1` | ~50.6 MB (combined pack) | `LK_R068_C135`, `LK_R068_C136` | MSFS 2020, MSFS 2024 | 34 m Barberyn Island Lighthouse with 5+ nm rotating `Fl W 20s` beacon, 7 colonial/landing buildings, stone jetty, `Palm_Tree` tropical foliage, & ZL20 aerial |
+| 2 | **[Ruwanweli Maha Seya (Anuradhapura)](LOCATIONS.md#2-ruwanweli-maha-seya-anuradhapura)** | `v1` | ~50.6 MB (combined pack) | `LK_R277_C183`, `LK_R276_C183` | MSFS 2020, MSFS 2024 | Canonical *Bubbulakara* 103 m stupa, 344-elephant *Eth Paura*, 4 corner chaityas, *Dhathu Mandiraya*, *North Pond*, stock exclusions, 5+ nm night lights, & ZL20 aerial |
 
 ![Barberyn Island (Beruwala Lighthouse) in MSFS](docs/screenshots/barberyn-island.jpg)
 *Barberyn Island (`v0`) seen in Microsoft Flight Simulator — 34 m Beruwala Lighthouse, colonial compound, coastal palms/foliage, and ZL20 shallow reef aerial imagery.*
@@ -58,6 +59,7 @@ Browse the full growing gallery with coordinates and in-game screenshots in **[L
 | :--- | :--- | :--- | :--- | :--- |
 | `msfs-compatibility` | MSFS 2020 & MSFS 2024 dual-sim rules | **approved** | `1.0.0` | [standards/msfs-compatibility.md](standards/msfs-compatibility.md) |
 | `lighthouses` | Lighthouses & maritime navigation aids | **approved** | `1.0.0` | [standards/lighthouses.md](standards/lighthouses.md) |
+| `chaityas` | Chaityas, stupas & Buddhist sacred compounds | **approved** | `1.0.0` | [standards/chaityas.md](standards/chaityas.md) |
 | `landmarks-and-pois` | Custom 3D landmarks, POIs & buildings | **approved** | `1.0.0` | [standards/landmarks-and-pois.md](standards/landmarks-and-pois.md) |
 | `aerial-imagery` | Custom aerial & satellite orthophotos (`.cgl`) | **approved** | `1.0.0` | [standards/aerial-imagery.md](standards/aerial-imagery.md) |
 | `terrain-and-dem` | Elevation mesh (DEM), coastlines & terraforming | **approved** | `1.0.0` | [standards/terrain-and-dem.md](standards/terrain-and-dem.md) |

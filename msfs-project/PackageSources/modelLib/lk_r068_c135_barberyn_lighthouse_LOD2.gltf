@@ -9,6 +9,7 @@
     }
   },
   "extensionsUsed": [
+    "ASOBO_macro_light",
     "ASOBO_material_glass",
     "ASOBO_normal_map_convention"
   ],
@@ -16,7 +17,9 @@
   "scenes": [
     {
       "nodes": [
-        0
+        0,
+        1,
+        2
       ]
     }
   ],
@@ -24,6 +27,68 @@
     {
       "name": "lk_r068_c135_barberyn_lighthouse_LOD2",
       "mesh": 0
+    },
+    {
+      "name": "Barberyn_Beacon_Rotating_Beam",
+      "translation": [
+        0.0,
+        30.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "extensions": {
+        "ASOBO_macro_light": {
+          "color": [
+            1.0,
+            0.97,
+            0.86
+          ],
+          "intensity": 3200.0,
+          "cone_angle": 24.0,
+          "has_simmetry": false,
+          "flash_frequency": 0.0,
+          "flash_duration": 0.0,
+          "flash_phase": 0.0,
+          "rotation_speed": 3.0,
+          "day_night_cycle": true
+        }
+      }
+    },
+    {
+      "name": "Barberyn_Beacon_Flash_Core",
+      "translation": [
+        0.0,
+        30.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "extensions": {
+        "ASOBO_macro_light": {
+          "color": [
+            1.0,
+            0.98,
+            0.9
+          ],
+          "intensity": 1400.0,
+          "cone_angle": 360.0,
+          "has_simmetry": true,
+          "flash_frequency": 3.0,
+          "flash_duration": 0.7,
+          "flash_phase": 0.0,
+          "rotation_speed": 0.0,
+          "day_night_cycle": true
+        }
+      }
     }
   ],
   "meshes": [

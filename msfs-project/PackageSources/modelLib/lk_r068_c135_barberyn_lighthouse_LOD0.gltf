@@ -48,8 +48,8 @@
             0.97,
             0.86
           ],
-          "intensity": 1800.0,
-          "cone_angle": 16.0,
+          "intensity": 3200.0,
+          "cone_angle": 24.0,
           "has_simmetry": false,
           "flash_frequency": 0.0,
           "flash_duration": 0.0,
@@ -79,11 +79,11 @@
             0.98,
             0.9
           ],
-          "intensity": 650.0,
+          "intensity": 1400.0,
           "cone_angle": 360.0,
           "has_simmetry": true,
           "flash_frequency": 3.0,
-          "flash_duration": 0.6,
+          "flash_duration": 0.7,
           "flash_phase": 0.0,
           "rotation_speed": 0.0,
           "day_night_cycle": true

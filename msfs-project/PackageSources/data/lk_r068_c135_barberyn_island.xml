@@ -40,8 +40,9 @@
   <!-- Coastal tropical/coconut palm canopy framing the tower & island ridge -->
   <Polygon displayName="Barberyn Coastal Palm Canopy">
     <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{95CF1010-A6EB-5FEE-A1FC-6981D5BC6791}"/>
-    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="115"/>
-    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="40"/>
+    <Attribute name="BiomeName" guid="{E5FA1B20-BB2F-40D5-913B-480C547CC9B8}" type="STRING" value="Palm_Tree"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="105"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="55"/>
     <Vertex lat="6.463800" lon="79.967700"/>
     <Vertex lat="6.464250" lon="79.968900"/>
     <Vertex lat="6.463450" lon="79.970050"/>

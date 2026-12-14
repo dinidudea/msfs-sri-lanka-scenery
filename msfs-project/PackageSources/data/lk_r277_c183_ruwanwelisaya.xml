@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FSData version="9.0">
+  <!-- Full exclusion replacing stock MSFS 2020/2024 assets over Ruwanweli Maha Seya sacred precinct -->
+  <ExclusionRectangle
+      displayName="Ruwanweli Maha Seya Stock Asset Exclusion"
+      latitudeMinimum="8.348900"
+      latitudeMaximum="8.351150"
+      longitudeMinimum="80.395250"
+      longitudeMaximum="80.397900"
+      excludeAllObjects="TRUE" />
+
+  <!-- Sacred compound flatten + clear stock autogen buildings and trees -->
+  <Polygon displayName="Ruwanweli Maha Seya Compound Flatten and Clearing" altitude="87.500000">
+    <Attribute name="UniqueGUID" guid="{359C73E8-06BE-4FB2-ABCB-EC942F7761D0}" type="GUID" value="{8E1480F2-C8E7-54DD-A6C3-AACA92AB5E3B}"/>
+    <Attribute name="FlattenFalloff" guid="{5548FDB5-2267-4328-8E6F-FD0A45ADEC8F}" type="FLOAT32" value="30.000000"/>
+    <Attribute name="FlattenMode" guid="{065E9D4D-6984-4D2A-91FD-3C33C4F53B22}" type="UINT8" value="1"/>
+    <Attribute name="ExcludeDetectedBuildings" guid="{5C1A2387-1F07-47DF-A569-962CF6258E55}" type="UINT8" value="1"/>
+    <Attribute name="VegetationScale" guid="{6A043F59-E6F2-4117-A2E4-D510E7317C29}" type="UINT32" value="0"/>
+    <Attribute name="VegetationDensity" guid="{41EFF715-C392-4B31-A457-50A504353A90}" type="UINT32" value="0"/>
+    <Vertex lat="8.351100" lon="80.395300"/>
+    <Vertex lat="8.351100" lon="80.397850"/>
+    <Vertex lat="8.348950" lon="80.397850"/>
+    <Vertex lat="8.348950" lon="80.395300"/>
+  </Polygon>
+
+  <SceneryObject displayName="Weli Maluwa Courtyard" instanceId="{7509FE08-19FE-5B98-A920-DC5CDF4B60CD}" lat="8.350040" lon="80.396380" alt="0.000" pitch="0.0" bank="0.0" heading="-2.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{06D01604-E8DB-5369-B169-3A67E839CE34}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Salapatala Maluwa and Eth Paura" instanceId="{D1501D40-3FBB-50EF-8879-3E614F07DF33}" lat="8.349990" lon="80.396388" alt="0.000" pitch="0.0" bank="0.0" heading="-2.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{B55F7F65-53AE-595E-B75C-72490340E912}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Ruwanweli Maha Seya Stupa" instanceId="{8F54F904-580D-5781-94FC-3C02431D1B98}" lat="8.349990" lon="80.396388" alt="0.000" pitch="0.0" bank="0.0" heading="-2.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{80803050-6CB4-5951-A1B4-65447D6E8022}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Northwestern Corner Chaitya" instanceId="{CFF5720A-07BC-5066-85D9-7D8015D57A0A}" lat="8.350553" lon="80.395864" alt="0.000" pitch="0.0" bank="0.0" heading="-2.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{10A6A29F-E05C-5003-8669-B3D3A7532DDF}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Northeastern Corner Chaitya" instanceId="{030BC088-CA5F-57F1-8B18-FEB25EA67A1B}" lat="8.350613" lon="80.396861" alt="0.000" pitch="0.0" bank="0.0" heading="-2.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{10A6A29F-E05C-5003-8669-B3D3A7532DDF}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Southwestern Corner Chaitya" instanceId="{DA6256E2-EC98-5CA7-8804-43AA9B3DD516}" lat="8.349454" lon="80.395913" alt="0.000" pitch="0.0" bank="0.0" heading="-2.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{10A6A29F-E05C-5003-8669-B3D3A7532DDF}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Southeastern Corner Chaitya" instanceId="{9D5193B3-D324-5BB3-9515-310FA1B57E81}" lat="8.349499" lon="80.396900" alt="0.000" pitch="0.0" bank="0.0" heading="-2.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{10A6A29F-E05C-5003-8669-B3D3A7532DDF}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="King Nissankamala Stone Stupa" instanceId="{61174ABE-7CF4-5E3C-AB1C-EA6FCBE9FED6}" lat="8.349664" lon="80.396095" alt="0.000" pitch="0.0" bank="0.0" heading="-2.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{9F7F33B1-318D-556A-BD10-3AFEA759170E}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="SE Shrine Hall" instanceId="{EDB55CA7-628E-515F-A7B5-37A03FC4E212}" lat="8.349808" lon="80.396864" alt="0.000" pitch="0.0" bank="0.0" heading="27.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{FA28FA29-ED02-5976-9BB4-0EF9BB17FA2E}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="NE Terrace Pavilion" instanceId="{0B4E27A1-7D70-53FB-B8C4-42A5D75F2F6C}" lat="8.350482" lon="80.396571" alt="0.000" pitch="0.0" bank="0.0" heading="-2.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{7B34D378-9865-5621-BF7C-E5F0CBB36D00}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="West Gate" instanceId="{952206D1-6443-5231-B1E2-68594BC07A80}" lat="8.349994" lon="80.395492" alt="0.000" pitch="0.0" bank="0.0" heading="87.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{27AB4AD2-88AF-5B0E-9A39-0B2F83CA3F67}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="North Gate" instanceId="{47AEB27E-9271-5BDA-902B-CDB795B2DF75}" lat="8.350948" lon="80.396365" alt="0.000" pitch="0.0" bank="0.0" heading="-2.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{27AB4AD2-88AF-5B0E-9A39-0B2F83CA3F67}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="East Gate" instanceId="{58C6D56E-7D7C-5A81-9176-10516339FE97}" lat="8.350072" lon="80.397270" alt="0.000" pitch="0.0" bank="0.0" heading="87.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{27AB4AD2-88AF-5B0E-9A39-0B2F83CA3F67}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="South Gate" instanceId="{69C6D262-CA98-5E66-9D1F-C024E207A166}" lat="8.349130" lon="80.396425" alt="0.000" pitch="0.0" bank="0.0" heading="-2.50" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{27AB4AD2-88AF-5B0E-9A39-0B2F83CA3F67}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Dhathu Mandiraya" instanceId="{BACB5ACF-5279-550C-BA63-BF2B1A4B606B}" lat="8.350412" lon="80.397375" alt="0.000" pitch="0.0" bank="0.0" heading="0.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{E9891E1C-3115-5167-A464-21AEDD56177C}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="Ruwanweliseya North Pond" instanceId="{36F4302C-9B53-54E4-9184-8CB92D6F4F09}" lat="8.350409" lon="80.397578" alt="0.000" pitch="0.0" bank="0.0" heading="0.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{2FE16276-3FFB-5AD4-BF29-CAF4573CD58E}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="East Precinct Shrine Hall" instanceId="{09BEFDD5-2FF2-5524-9027-2FAA7460FBEE}" lat="8.350193" lon="80.397405" alt="0.000" pitch="0.0" bank="0.0" heading="0.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{BDBADB62-9F02-51E5-847F-188928E0FC07}" scale="1.000"/>
+  </SceneryObject>
+  <SceneryObject displayName="East Temple Annex" instanceId="{BC3716AF-1BF3-5512-9131-C317D5F02F0A}" lat="8.350266" lon="80.397668" alt="0.000" pitch="0.0" bank="0.0" heading="0.00" altitudeIsAgl="TRUE" snapToGround="TRUE" snapToNormal="FALSE" imageComplexity="NORMAL">
+    <LibraryObject name="{6C3C370A-360F-5681-84BB-79FBC801BBB2}" scale="1.000"/>
+  </SceneryObject>
+
+  <!-- In-Sim & World Map POI Marker -->
+  <LandmarkLocation instanceId="{F84FE201-EA9C-510C-81EB-C8A8D73A13EF}" displayName="Ruwanweli Maha Seya" lat="8.349990" lon="80.396388" alt="108.000" name="Ruwanweli Maha Seya" type="POI" offset="15.0" owner="dinidu"/>
+</FSData>

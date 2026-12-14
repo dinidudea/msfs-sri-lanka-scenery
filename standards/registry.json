@@ -29,6 +29,15 @@
       "applies_to": ["road", "expressway", "rail", "bridge"],
       "approved_at": null
     },
+    "chaityas": {
+      "id": "chaityas",
+      "title": "Chaityas, Stupas & Buddhist Sacred Compounds",
+      "file": "standards/chaityas.md",
+      "status": "approved",
+      "version": "1.0.0",
+      "applies_to": ["chaitya", "stupa", "dagoba", "wahalkada", "eth-paura", "maluwa"],
+      "approved_at": "2026-12-14T11:32:00Z"
+    },
     "lighthouses": {
       "id": "lighthouses",
       "title": "Lighthouses & Maritime Navigation Aids",

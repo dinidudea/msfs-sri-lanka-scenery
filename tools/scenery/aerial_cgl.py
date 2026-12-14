@@ -112,6 +112,7 @@ def build_feathered_zl20_cgl_tiles(
     target_zoom: int = 20,
     expand_px_at_target: int = 160,
     feather_radius_px: int = 64,
+    clear_existing: bool = False,
 ) -> dict[str, Any]:
     """
     Fetch public Esri World Imagery at source_zoom covering polygons_latlon,
@@ -167,8 +168,9 @@ def build_feathered_zl20_cgl_tiles(
 
     # Align and slice into exact ZL20 256x256 quadkey tiles
     output_tiles_dir.mkdir(parents=True, exist_ok=True)
-    for old_png in output_tiles_dir.glob("*.png"):
-        old_png.unlink()
+    if clear_existing:
+        for old_png in output_tiles_dir.glob("*.png"):
+            old_png.unlink()
 
     zl20_x0 = tx0 * scale
     zl20_y0 = ty0 * scale

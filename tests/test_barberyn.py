@@ -49,17 +49,23 @@ class TestBarberynIsland(unittest.TestCase):
                     self.assertTrue(tex_path.is_file(), f"Missing texture: {tex_path}")
 
     def test_lighthouse_has_working_flashing_macro_light(self) -> None:
-        lod0 = json.loads((MODELLIB / "lk_r068_c135_barberyn_lighthouse_LOD0.gltf").read_text(encoding="utf-8"))
-        self.assertIn("ASOBO_macro_light", lod0["extensionsUsed"])
-        lights = [
-            n["extensions"]["ASOBO_macro_light"]
-            for n in lod0["nodes"]
-            if "extensions" in n and "ASOBO_macro_light" in n["extensions"]
-        ]
-        self.assertEqual(len(lights), 2)
-        for lt in lights:
-            self.assertTrue(lt["day_night_cycle"])
-            self.assertIn("has_simmetry", lt)
+        model_xml = etree.parse(str(MODELLIB / "lk_r068_c135_barberyn_lighthouse.xml")).getroot()
+        min_sizes = [el.attrib["minSize"] for el in model_xml.findall(".//LOD")]
+        self.assertEqual(min_sizes[-1], "0")
+
+        for lod_idx in range(3):
+            lod = json.loads((MODELLIB / f"lk_r068_c135_barberyn_lighthouse_LOD{lod_idx}.gltf").read_text(encoding="utf-8"))
+            self.assertIn("ASOBO_macro_light", lod["extensionsUsed"])
+            lights = [
+                n["extensions"]["ASOBO_macro_light"]
+                for n in lod["nodes"]
+                if "extensions" in n and "ASOBO_macro_light" in n["extensions"]
+            ]
+            self.assertEqual(len(lights), 2)
+            self.assertTrue(any(abs(lt.get("rotation_speed", 0.0) - 3.0) < 1e-6 for lt in lights))
+            for lt in lights:
+                self.assertTrue(lt["day_night_cycle"])
+                self.assertIn("has_simmetry", lt)
 
     def test_zl20_quadkey_png_tiles_valid(self) -> None:
         pngs = list(CGL_TILES.glob("*.png"))
@@ -79,6 +85,11 @@ class TestBarberynIsland(unittest.TestCase):
         if BGLCOMP_XSD.is_file():
             schema = etree.XMLSchema(etree.parse(str(BGLCOMP_XSD)))
             schema.assertValid(doc)
+        biome_attrs = [
+            el.attrib.get("value")
+            for el in doc.findall(".//Attribute[@name='BiomeName']")
+        ]
+        self.assertIn("Palm_Tree", biome_attrs)
 
 
 if __name__ == "__main__":
