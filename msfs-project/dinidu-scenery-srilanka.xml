@@ -1,0 +1,7 @@
+<Project Version="2" Name="dinidu-scenery-srilanka" FolderName="Packages" MetadataFolderName="PackagesMetadata">
+	<OutputDirectory>.</OutputDirectory>
+	<TemporaryOutputDirectory>_PackageInt</TemporaryOutputDirectory>
+	<Packages>
+		<Package>PackageDefinitions\dinidu-scenery-srilanka.xml</Package>
+	</Packages>
+</Project>

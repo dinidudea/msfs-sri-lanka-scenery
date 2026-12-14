@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "name": "Sri Lanka 435x450 km 1 km Reference Grid",
+  "crs": {
+    "epsg": 32644,
+    "name": "WGS 84 / UTM zone 44N",
+    "datum": "WGS84",
+    "units": "meter"
+  },
+  "dimensions": {
+    "cols_ew": 435,
+    "rows_ns": 450,
+    "cell_size_m": 1000,
+    "width_km": 435,
+    "height_km": 450,
+    "total_cells": 195750
+  },
+  "origin_utm_sw": {
+    "easting_m": 250000,
+    "northing_m": 646000
+  },
+  "extent_utm": {
+    "easting_min_m": 250000,
+    "easting_max_m": 685000,
+    "northing_min_m": 646000,
+    "northing_max_m": 1096000
+  },
+  "extent_wgs84_corners": {
+    "sw": {
+      "lat": 5.839826,
+      "lon": 78.742247
+    },
+    "se": {
+      "lat": 5.841877,
+      "lon": 82.670936
+    },
+    "ne": {
+      "lat": 9.910626,
+      "lon": 82.687335
+    },
+    "nw": {
+      "lat": 9.907125,
+      "lon": 78.720099
+    }
+  },
+  "sectors": {
+    "sector_cells": 50,
+    "sector_cols": 9,
+    "sector_rows": 9,
+    "total_sectors": 81,
+    "edge_note": "Eastmost sector column (scol=08) spans 35 km (cols 400..434)."
+  },
+  "naming": {
+    "cell_id_pattern": "LK_R{row:03d}_C{col:03d}",
+    "sector_id_pattern": "S_{srow:02d}_{scol:02d}",
+    "indexing": "row 0..449 South->North, col 0..434 West->East"
+  }
+}

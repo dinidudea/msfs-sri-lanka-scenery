@@ -1,0 +1,9 @@
+# Dual License Notice
+
+This repository uses a dual-licensing model to keep both the software tooling and the flight simulator scenery content open and reusable:
+
+1. **Code & Tooling (`MIT License`)** — applies to `tools/`, `tests/`, `.github/`, and build/release scripts.
+   See [LICENSE-CODE](LICENSE-CODE).
+
+2. **Scenery Assets, Spatial Grid References & Standards (`CC-BY-SA 4.0`)** — applies to `msfs-project/`, `grid/`, `standards/`, and documentation.
+   See [LICENSE-ASSETS](LICENSE-ASSETS).

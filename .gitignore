@@ -1,0 +1,22 @@
+# Separate repository (dinidudea/msfs-sri-lanka-updater)
+updater/
+
+# Generated local caches and build outputs
+grid/.cache/
+msfs-project/Packages/
+msfs-project/_PackageInt/
+/dist/
+/build/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db

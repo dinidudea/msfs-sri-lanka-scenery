@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Living registry of scenery authoring standards. Agents MUST ensure every required standard has status 'approved' before generating scenery content.",
+  "standards": {
+    "msfs-compatibility": {
+      "id": "msfs-compatibility",
+      "title": "MSFS 2020 & MSFS 2024 Dual-Compatibility Standard",
+      "file": "standards/msfs-compatibility.md",
+      "status": "approved",
+      "version": "1.0.0",
+      "applies_to": ["all"],
+      "approved_at": "2026-12-14T06:10:00Z"
+    },
+    "airports": {
+      "id": "airports",
+      "title": "Airports, Airstrips, Helipads & Seaplane Bases",
+      "file": "standards/airports.md",
+      "status": "draft",
+      "version": "0.1.0",
+      "applies_to": ["airport", "airstrip", "helipad", "seaplane-base"],
+      "approved_at": null
+    },
+    "roads-and-rail": {
+      "id": "roads-and-rail",
+      "title": "Roads, Expressways, Bridges & Railways",
+      "file": "standards/roads-and-rail.md",
+      "status": "draft",
+      "version": "0.1.0",
+      "applies_to": ["road", "expressway", "rail", "bridge"],
+      "approved_at": null
+    },
+    "landmarks-and-pois": {
+      "id": "landmarks-and-pois",
+      "title": "Custom 3D Landmarks, POIs & Buildings",
+      "file": "standards/landmarks-and-pois.md",
+      "status": "draft",
+      "version": "0.1.0",
+      "applies_to": ["landmark", "building", "poi"],
+      "approved_at": null
+    },
+    "aerial-imagery": {
+      "id": "aerial-imagery",
+      "title": "Custom Aerial & Satellite Orthophotos (.cgl)",
+      "file": "standards/aerial-imagery.md",
+      "status": "draft",
+      "version": "0.1.0",
+      "applies_to": ["aerial", "orthophoto", "cgl"],
+      "approved_at": null
+    },
+    "terrain-and-dem": {
+      "id": "terrain-and-dem",
+      "title": "Elevation Mesh (DEM), Coastlines & Terraforming",
+      "file": "standards/terrain-and-dem.md",
+      "status": "draft",
+      "version": "0.1.0",
+      "applies_to": ["dem", "terrain", "terraforming", "coastline"],
+      "approved_at": null
+    },
+    "vegetation-and-water": {
+      "id": "vegetation-and-water",
+      "title": "Biomes, Vegetation, Tanks/Wewas & Water Masks",
+      "file": "standards/vegetation-and-water.md",
+      "status": "draft",
+      "version": "0.1.0",
+      "applies_to": ["vegetation", "water", "lake", "river", "lagoon"],
+      "approved_at": null
+    }
+  }
+}

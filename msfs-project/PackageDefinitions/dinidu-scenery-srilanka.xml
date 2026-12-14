@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage Name="dinidu-scenery-srilanka" Version="0.1.0">
+	<ItemSettings>
+		<ContentType>SCENERY</ContentType>
+		<Title>Sri Lanka Detailed Scenery</Title>
+		<Manufacturer>dinidu</Manufacturer>
+		<Creator>dinidu</Creator>
+		<Description>Detailed 435x450 km grid-referenced Sri Lanka scenery for MSFS 2020 and MSFS 2024.</Description>
+	</ItemSettings>
+	<Flags>
+		<VisibleInStore>false</VisibleInStore>
+		<CanBeReferenced>false</CanBeReferenced>
+	</Flags>
+	<PackageOrderHint>CUSTOM_SCENERY</PackageOrderHint>
+	<AssetGroups>
+		<AssetGroup Name="ContentInfo">
+			<Type>ContentInfo</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\ContentInfo\dinidu-scenery-srilanka</AssetDir>
+			<OutputDir>ContentInfo\dinidu-scenery-srilanka</OutputDir>
+		</AssetGroup>
+		<!--
+		Reference AssetGroup templates — uncomment each block once real assets are authored in PackageSources/:
+
+		<AssetGroup Name="srilanka-modellib">
+			<Type>ModelLib</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\modelLib</AssetDir>
+			<OutputDir>scenery\dinidu-srilanka\modelLib</OutputDir>
+		</AssetGroup>
+
+		<AssetGroup Name="srilanka-materials">
+			<Type>MaterialLib</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\materials</AssetDir>
+			<OutputDir>MaterialLibs\dinidu-srilanka</OutputDir>
+		</AssetGroup>
+
+		<AssetGroup Name="srilanka-scenery">
+			<Type>BGL</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\data</AssetDir>
+			<OutputDir>scenery\dinidu-srilanka</OutputDir>
+		</AssetGroup>
+
+		<AssetGroup Name="srilanka-cgl">
+			<Type>CGL</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources\CGL</AssetDir>
+			<OutputDir>CGL</OutputDir>
+		</AssetGroup>
+		-->
+	</AssetGroups>
+</AssetPackage>

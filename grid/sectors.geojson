@@ -1,0 +1,3246 @@
+{
+  "type": "FeatureCollection",
+  "name": "Sri_Lanka_50km_Sectors",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_00_00",
+        "srow": 0,
+        "scol": 0,
+        "row_start": 0,
+        "row_end": 49,
+        "col_start": 0,
+        "col_end": 49,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.742247,
+              5.839826
+            ],
+            [
+              79.193626,
+              5.841458
+            ],
+            [
+              79.19212,
+              6.293547
+            ],
+            [
+              78.740365,
+              6.291787
+            ],
+            [
+              78.742247,
+              5.839826
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_00_01",
+        "srow": 0,
+        "scol": 1,
+        "row_start": 0,
+        "row_end": 49,
+        "col_start": 50,
+        "col_end": 99,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.193626,
+              5.841458
+            ],
+            [
+              79.64512,
+              5.842728
+            ],
+            [
+              79.64399,
+              6.294916
+            ],
+            [
+              79.19212,
+              6.293547
+            ],
+            [
+              79.193626,
+              5.841458
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_00_02",
+        "srow": 0,
+        "scol": 2,
+        "row_start": 0,
+        "row_end": 49,
+        "col_start": 100,
+        "col_end": 149,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.64512,
+              5.842728
+            ],
+            [
+              80.096699,
+              5.843635
+            ],
+            [
+              80.095946,
+              6.295894
+            ],
+            [
+              79.64399,
+              6.294916
+            ],
+            [
+              79.64512,
+              5.842728
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_00_03",
+        "srow": 0,
+        "scol": 3,
+        "row_start": 0,
+        "row_end": 49,
+        "col_start": 150,
+        "col_end": 199,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.096699,
+              5.843635
+            ],
+            [
+              80.548335,
+              5.84418
+            ],
+            [
+              80.547958,
+              6.296481
+            ],
+            [
+              80.095946,
+              6.295894
+            ],
+            [
+              80.096699,
+              5.843635
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_00_04",
+        "srow": 0,
+        "scol": 4,
+        "row_start": 0,
+        "row_end": 49,
+        "col_start": 200,
+        "col_end": 249,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.548335,
+              5.84418
+            ],
+            [
+              81.0,
+              5.844362
+            ],
+            [
+              81.0,
+              6.296676
+            ],
+            [
+              80.547958,
+              6.296481
+            ],
+            [
+              80.548335,
+              5.84418
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_00_05",
+        "srow": 0,
+        "scol": 5,
+        "row_start": 0,
+        "row_end": 49,
+        "col_start": 250,
+        "col_end": 299,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.0,
+              5.844362
+            ],
+            [
+              81.451665,
+              5.84418
+            ],
+            [
+              81.452042,
+              6.296481
+            ],
+            [
+              81.0,
+              6.296676
+            ],
+            [
+              81.0,
+              5.844362
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_00_06",
+        "srow": 0,
+        "scol": 6,
+        "row_start": 0,
+        "row_end": 49,
+        "col_start": 300,
+        "col_end": 349,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.451665,
+              5.84418
+            ],
+            [
+              81.903301,
+              5.843635
+            ],
+            [
+              81.904054,
+              6.295894
+            ],
+            [
+              81.452042,
+              6.296481
+            ],
+            [
+              81.451665,
+              5.84418
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_00_07",
+        "srow": 0,
+        "scol": 7,
+        "row_start": 0,
+        "row_end": 49,
+        "col_start": 350,
+        "col_end": 399,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.903301,
+              5.843635
+            ],
+            [
+              82.35488,
+              5.842728
+            ],
+            [
+              82.35601,
+              6.294916
+            ],
+            [
+              81.904054,
+              6.295894
+            ],
+            [
+              81.903301,
+              5.843635
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_00_08",
+        "srow": 0,
+        "scol": 8,
+        "row_start": 0,
+        "row_end": 49,
+        "col_start": 400,
+        "col_end": 434,
+        "cell_count": 1750
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              82.35488,
+              5.842728
+            ],
+            [
+              82.670936,
+              5.841877
+            ],
+            [
+              82.67233,
+              6.293998
+            ],
+            [
+              82.35601,
+              6.294916
+            ],
+            [
+              82.35488,
+              5.842728
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_01_00",
+        "srow": 1,
+        "scol": 0,
+        "row_start": 50,
+        "row_end": 99,
+        "col_start": 0,
+        "col_end": 49,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.740365,
+              6.291787
+            ],
+            [
+              79.19212,
+              6.293547
+            ],
+            [
+              79.1905,
+              6.745627
+            ],
+            [
+              78.73834,
+              6.74374
+            ],
+            [
+              78.740365,
+              6.291787
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_01_01",
+        "srow": 1,
+        "scol": 1,
+        "row_start": 50,
+        "row_end": 99,
+        "col_start": 50,
+        "col_end": 99,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.19212,
+              6.293547
+            ],
+            [
+              79.64399,
+              6.294916
+            ],
+            [
+              79.642774,
+              6.747095
+            ],
+            [
+              79.1905,
+              6.745627
+            ],
+            [
+              79.19212,
+              6.293547
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_01_02",
+        "srow": 1,
+        "scol": 2,
+        "row_start": 50,
+        "row_end": 99,
+        "col_start": 100,
+        "col_end": 149,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.64399,
+              6.294916
+            ],
+            [
+              80.095946,
+              6.295894
+            ],
+            [
+              80.095135,
+              6.748144
+            ],
+            [
+              79.642774,
+              6.747095
+            ],
+            [
+              79.64399,
+              6.294916
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_01_03",
+        "srow": 1,
+        "scol": 3,
+        "row_start": 50,
+        "row_end": 99,
+        "col_start": 150,
+        "col_end": 199,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.095946,
+              6.295894
+            ],
+            [
+              80.547958,
+              6.296481
+            ],
+            [
+              80.547553,
+              6.748774
+            ],
+            [
+              80.095135,
+              6.748144
+            ],
+            [
+              80.095946,
+              6.295894
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_01_04",
+        "srow": 1,
+        "scol": 4,
+        "row_start": 50,
+        "row_end": 99,
+        "col_start": 200,
+        "col_end": 249,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.547958,
+              6.296481
+            ],
+            [
+              81.0,
+              6.296676
+            ],
+            [
+              81.0,
+              6.748983
+            ],
+            [
+              80.547553,
+              6.748774
+            ],
+            [
+              80.547958,
+              6.296481
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_01_05",
+        "srow": 1,
+        "scol": 5,
+        "row_start": 50,
+        "row_end": 99,
+        "col_start": 250,
+        "col_end": 299,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.0,
+              6.296676
+            ],
+            [
+              81.452042,
+              6.296481
+            ],
+            [
+              81.452447,
+              6.748774
+            ],
+            [
+              81.0,
+              6.748983
+            ],
+            [
+              81.0,
+              6.296676
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_01_06",
+        "srow": 1,
+        "scol": 6,
+        "row_start": 50,
+        "row_end": 99,
+        "col_start": 300,
+        "col_end": 349,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.452042,
+              6.296481
+            ],
+            [
+              81.904054,
+              6.295894
+            ],
+            [
+              81.904865,
+              6.748144
+            ],
+            [
+              81.452447,
+              6.748774
+            ],
+            [
+              81.452042,
+              6.296481
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_01_07",
+        "srow": 1,
+        "scol": 7,
+        "row_start": 50,
+        "row_end": 99,
+        "col_start": 350,
+        "col_end": 399,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.904054,
+              6.295894
+            ],
+            [
+              82.35601,
+              6.294916
+            ],
+            [
+              82.357226,
+              6.747095
+            ],
+            [
+              81.904865,
+              6.748144
+            ],
+            [
+              81.904054,
+              6.295894
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_01_08",
+        "srow": 1,
+        "scol": 8,
+        "row_start": 50,
+        "row_end": 99,
+        "col_start": 400,
+        "col_end": 434,
+        "cell_count": 1750
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              82.35601,
+              6.294916
+            ],
+            [
+              82.67233,
+              6.293998
+            ],
+            [
+              82.673829,
+              6.746111
+            ],
+            [
+              82.357226,
+              6.747095
+            ],
+            [
+              82.35601,
+              6.294916
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_02_00",
+        "srow": 2,
+        "scol": 0,
+        "row_start": 100,
+        "row_end": 149,
+        "col_start": 0,
+        "col_end": 49,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.73834,
+              6.74374
+            ],
+            [
+              79.1905,
+              6.745627
+            ],
+            [
+              79.188764,
+              7.197698
+            ],
+            [
+              78.736172,
+              7.195684
+            ],
+            [
+              78.73834,
+              6.74374
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_02_01",
+        "srow": 2,
+        "scol": 1,
+        "row_start": 100,
+        "row_end": 149,
+        "col_start": 50,
+        "col_end": 99,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.1905,
+              6.745627
+            ],
+            [
+              79.642774,
+              6.747095
+            ],
+            [
+              79.641472,
+              7.199266
+            ],
+            [
+              79.188764,
+              7.197698
+            ],
+            [
+              79.1905,
+              6.745627
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_02_02",
+        "srow": 2,
+        "scol": 2,
+        "row_start": 100,
+        "row_end": 149,
+        "col_start": 100,
+        "col_end": 149,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.642774,
+              6.747095
+            ],
+            [
+              80.095135,
+              6.748144
+            ],
+            [
+              80.094266,
+              7.200386
+            ],
+            [
+              79.641472,
+              7.199266
+            ],
+            [
+              79.642774,
+              6.747095
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_02_03",
+        "srow": 2,
+        "scol": 3,
+        "row_start": 100,
+        "row_end": 149,
+        "col_start": 150,
+        "col_end": 199,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.095135,
+              6.748144
+            ],
+            [
+              80.547553,
+              6.748774
+            ],
+            [
+              80.547119,
+              7.201058
+            ],
+            [
+              80.094266,
+              7.200386
+            ],
+            [
+              80.095135,
+              6.748144
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_02_04",
+        "srow": 2,
+        "scol": 4,
+        "row_start": 100,
+        "row_end": 149,
+        "col_start": 200,
+        "col_end": 249,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.547553,
+              6.748774
+            ],
+            [
+              81.0,
+              6.748983
+            ],
+            [
+              81.0,
+              7.201282
+            ],
+            [
+              80.547119,
+              7.201058
+            ],
+            [
+              80.547553,
+              6.748774
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_02_05",
+        "srow": 2,
+        "scol": 5,
+        "row_start": 100,
+        "row_end": 149,
+        "col_start": 250,
+        "col_end": 299,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.0,
+              6.748983
+            ],
+            [
+              81.452447,
+              6.748774
+            ],
+            [
+              81.452881,
+              7.201058
+            ],
+            [
+              81.0,
+              7.201282
+            ],
+            [
+              81.0,
+              6.748983
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_02_06",
+        "srow": 2,
+        "scol": 6,
+        "row_start": 100,
+        "row_end": 149,
+        "col_start": 300,
+        "col_end": 349,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.452447,
+              6.748774
+            ],
+            [
+              81.904865,
+              6.748144
+            ],
+            [
+              81.905734,
+              7.200386
+            ],
+            [
+              81.452881,
+              7.201058
+            ],
+            [
+              81.452447,
+              6.748774
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_02_07",
+        "srow": 2,
+        "scol": 7,
+        "row_start": 100,
+        "row_end": 149,
+        "col_start": 350,
+        "col_end": 399,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.904865,
+              6.748144
+            ],
+            [
+              82.357226,
+              6.747095
+            ],
+            [
+              82.358528,
+              7.199266
+            ],
+            [
+              81.905734,
+              7.200386
+            ],
+            [
+              81.904865,
+              6.748144
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_02_08",
+        "srow": 2,
+        "scol": 8,
+        "row_start": 100,
+        "row_end": 149,
+        "col_start": 400,
+        "col_end": 434,
+        "cell_count": 1750
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              82.357226,
+              6.747095
+            ],
+            [
+              82.673829,
+              6.746111
+            ],
+            [
+              82.675435,
+              7.198216
+            ],
+            [
+              82.358528,
+              7.199266
+            ],
+            [
+              82.357226,
+              6.747095
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_03_00",
+        "srow": 3,
+        "scol": 0,
+        "row_start": 150,
+        "row_end": 199,
+        "col_start": 0,
+        "col_end": 49,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.736172,
+              7.195684
+            ],
+            [
+              79.188764,
+              7.197698
+            ],
+            [
+              79.186912,
+              7.64976
+            ],
+            [
+              78.733858,
+              7.647618
+            ],
+            [
+              78.736172,
+              7.195684
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_03_01",
+        "srow": 3,
+        "scol": 1,
+        "row_start": 150,
+        "row_end": 199,
+        "col_start": 50,
+        "col_end": 99,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.188764,
+              7.197698
+            ],
+            [
+              79.641472,
+              7.199266
+            ],
+            [
+              79.640083,
+              7.651428
+            ],
+            [
+              79.186912,
+              7.64976
+            ],
+            [
+              79.188764,
+              7.197698
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_03_02",
+        "srow": 3,
+        "scol": 2,
+        "row_start": 150,
+        "row_end": 199,
+        "col_start": 100,
+        "col_end": 149,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.641472,
+              7.199266
+            ],
+            [
+              80.094266,
+              7.200386
+            ],
+            [
+              80.09334,
+              7.652619
+            ],
+            [
+              79.640083,
+              7.651428
+            ],
+            [
+              79.641472,
+              7.199266
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_03_03",
+        "srow": 3,
+        "scol": 3,
+        "row_start": 150,
+        "row_end": 199,
+        "col_start": 150,
+        "col_end": 199,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.094266,
+              7.200386
+            ],
+            [
+              80.547119,
+              7.201058
+            ],
+            [
+              80.546655,
+              7.653334
+            ],
+            [
+              80.09334,
+              7.652619
+            ],
+            [
+              80.094266,
+              7.200386
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_03_04",
+        "srow": 3,
+        "scol": 4,
+        "row_start": 150,
+        "row_end": 199,
+        "col_start": 200,
+        "col_end": 249,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.547119,
+              7.201058
+            ],
+            [
+              81.0,
+              7.201282
+            ],
+            [
+              81.0,
+              7.653572
+            ],
+            [
+              80.546655,
+              7.653334
+            ],
+            [
+              80.547119,
+              7.201058
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_03_05",
+        "srow": 3,
+        "scol": 5,
+        "row_start": 150,
+        "row_end": 199,
+        "col_start": 250,
+        "col_end": 299,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.0,
+              7.201282
+            ],
+            [
+              81.452881,
+              7.201058
+            ],
+            [
+              81.453345,
+              7.653334
+            ],
+            [
+              81.0,
+              7.653572
+            ],
+            [
+              81.0,
+              7.201282
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_03_06",
+        "srow": 3,
+        "scol": 6,
+        "row_start": 150,
+        "row_end": 199,
+        "col_start": 300,
+        "col_end": 349,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.452881,
+              7.201058
+            ],
+            [
+              81.905734,
+              7.200386
+            ],
+            [
+              81.90666,
+              7.652619
+            ],
+            [
+              81.453345,
+              7.653334
+            ],
+            [
+              81.452881,
+              7.201058
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_03_07",
+        "srow": 3,
+        "scol": 7,
+        "row_start": 150,
+        "row_end": 199,
+        "col_start": 350,
+        "col_end": 399,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.905734,
+              7.200386
+            ],
+            [
+              82.358528,
+              7.199266
+            ],
+            [
+              82.359917,
+              7.651428
+            ],
+            [
+              81.90666,
+              7.652619
+            ],
+            [
+              81.905734,
+              7.200386
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_03_08",
+        "srow": 3,
+        "scol": 8,
+        "row_start": 150,
+        "row_end": 199,
+        "col_start": 400,
+        "col_end": 434,
+        "cell_count": 1750
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              82.358528,
+              7.199266
+            ],
+            [
+              82.675435,
+              7.198216
+            ],
+            [
+              82.677147,
+              7.650311
+            ],
+            [
+              82.359917,
+              7.651428
+            ],
+            [
+              82.358528,
+              7.199266
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_04_00",
+        "srow": 4,
+        "scol": 0,
+        "row_start": 200,
+        "row_end": 249,
+        "col_start": 0,
+        "col_end": 49,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.733858,
+              7.647618
+            ],
+            [
+              79.186912,
+              7.64976
+            ],
+            [
+              79.184945,
+              8.101813
+            ],
+            [
+              78.7314,
+              8.099542
+            ],
+            [
+              78.733858,
+              7.647618
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_04_01",
+        "srow": 4,
+        "scol": 1,
+        "row_start": 200,
+        "row_end": 249,
+        "col_start": 50,
+        "col_end": 99,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.186912,
+              7.64976
+            ],
+            [
+              79.640083,
+              7.651428
+            ],
+            [
+              79.638606,
+              8.10358
+            ],
+            [
+              79.184945,
+              8.101813
+            ],
+            [
+              79.186912,
+              7.64976
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_04_02",
+        "srow": 4,
+        "scol": 2,
+        "row_start": 200,
+        "row_end": 249,
+        "col_start": 100,
+        "col_end": 149,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.640083,
+              7.651428
+            ],
+            [
+              80.09334,
+              7.652619
+            ],
+            [
+              80.092356,
+              8.104842
+            ],
+            [
+              79.638606,
+              8.10358
+            ],
+            [
+              79.640083,
+              7.651428
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_04_03",
+        "srow": 4,
+        "scol": 3,
+        "row_start": 200,
+        "row_end": 249,
+        "col_start": 150,
+        "col_end": 199,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.09334,
+              7.652619
+            ],
+            [
+              80.546655,
+              7.653334
+            ],
+            [
+              80.546163,
+              8.1056
+            ],
+            [
+              80.092356,
+              8.104842
+            ],
+            [
+              80.09334,
+              7.652619
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_04_04",
+        "srow": 4,
+        "scol": 4,
+        "row_start": 200,
+        "row_end": 249,
+        "col_start": 200,
+        "col_end": 249,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.546655,
+              7.653334
+            ],
+            [
+              81.0,
+              7.653572
+            ],
+            [
+              81.0,
+              8.105852
+            ],
+            [
+              80.546163,
+              8.1056
+            ],
+            [
+              80.546655,
+              7.653334
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_04_05",
+        "srow": 4,
+        "scol": 5,
+        "row_start": 200,
+        "row_end": 249,
+        "col_start": 250,
+        "col_end": 299,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.0,
+              7.653572
+            ],
+            [
+              81.453345,
+              7.653334
+            ],
+            [
+              81.453837,
+              8.1056
+            ],
+            [
+              81.0,
+              8.105852
+            ],
+            [
+              81.0,
+              7.653572
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_04_06",
+        "srow": 4,
+        "scol": 6,
+        "row_start": 200,
+        "row_end": 249,
+        "col_start": 300,
+        "col_end": 349,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.453345,
+              7.653334
+            ],
+            [
+              81.90666,
+              7.652619
+            ],
+            [
+              81.907644,
+              8.104842
+            ],
+            [
+              81.453837,
+              8.1056
+            ],
+            [
+              81.453345,
+              7.653334
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_04_07",
+        "srow": 4,
+        "scol": 7,
+        "row_start": 200,
+        "row_end": 249,
+        "col_start": 350,
+        "col_end": 399,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.90666,
+              7.652619
+            ],
+            [
+              82.359917,
+              7.651428
+            ],
+            [
+              82.361394,
+              8.10358
+            ],
+            [
+              81.907644,
+              8.104842
+            ],
+            [
+              81.90666,
+              7.652619
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_04_08",
+        "srow": 4,
+        "scol": 8,
+        "row_start": 200,
+        "row_end": 249,
+        "col_start": 400,
+        "col_end": 434,
+        "cell_count": 1750
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              82.359917,
+              7.651428
+            ],
+            [
+              82.677147,
+              7.650311
+            ],
+            [
+              82.678968,
+              8.102396
+            ],
+            [
+              82.361394,
+              8.10358
+            ],
+            [
+              82.359917,
+              7.651428
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_05_00",
+        "srow": 5,
+        "scol": 0,
+        "row_start": 250,
+        "row_end": 299,
+        "col_start": 0,
+        "col_end": 49,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.7314,
+              8.099542
+            ],
+            [
+              79.184945,
+              8.101813
+            ],
+            [
+              79.182861,
+              8.553854
+            ],
+            [
+              78.728796,
+              8.551455
+            ],
+            [
+              78.7314,
+              8.099542
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_05_01",
+        "srow": 5,
+        "scol": 1,
+        "row_start": 250,
+        "row_end": 299,
+        "col_start": 50,
+        "col_end": 99,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.184945,
+              8.101813
+            ],
+            [
+              79.638606,
+              8.10358
+            ],
+            [
+              79.637043,
+              8.555721
+            ],
+            [
+              79.182861,
+              8.553854
+            ],
+            [
+              79.184945,
+              8.101813
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_05_02",
+        "srow": 5,
+        "scol": 2,
+        "row_start": 250,
+        "row_end": 299,
+        "col_start": 100,
+        "col_end": 149,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.638606,
+              8.10358
+            ],
+            [
+              80.092356,
+              8.104842
+            ],
+            [
+              80.091313,
+              8.557055
+            ],
+            [
+              79.637043,
+              8.555721
+            ],
+            [
+              79.638606,
+              8.10358
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_05_03",
+        "srow": 5,
+        "scol": 3,
+        "row_start": 250,
+        "row_end": 299,
+        "col_start": 150,
+        "col_end": 199,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.092356,
+              8.104842
+            ],
+            [
+              80.546163,
+              8.1056
+            ],
+            [
+              80.545642,
+              8.557856
+            ],
+            [
+              80.091313,
+              8.557055
+            ],
+            [
+              80.092356,
+              8.104842
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_05_04",
+        "srow": 5,
+        "scol": 4,
+        "row_start": 250,
+        "row_end": 299,
+        "col_start": 200,
+        "col_end": 249,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.546163,
+              8.1056
+            ],
+            [
+              81.0,
+              8.105852
+            ],
+            [
+              81.0,
+              8.558122
+            ],
+            [
+              80.545642,
+              8.557856
+            ],
+            [
+              80.546163,
+              8.1056
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_05_05",
+        "srow": 5,
+        "scol": 5,
+        "row_start": 250,
+        "row_end": 299,
+        "col_start": 250,
+        "col_end": 299,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.0,
+              8.105852
+            ],
+            [
+              81.453837,
+              8.1056
+            ],
+            [
+              81.454358,
+              8.557856
+            ],
+            [
+              81.0,
+              8.558122
+            ],
+            [
+              81.0,
+              8.105852
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_05_06",
+        "srow": 5,
+        "scol": 6,
+        "row_start": 250,
+        "row_end": 299,
+        "col_start": 300,
+        "col_end": 349,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.453837,
+              8.1056
+            ],
+            [
+              81.907644,
+              8.104842
+            ],
+            [
+              81.908687,
+              8.557055
+            ],
+            [
+              81.454358,
+              8.557856
+            ],
+            [
+              81.453837,
+              8.1056
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_05_07",
+        "srow": 5,
+        "scol": 7,
+        "row_start": 250,
+        "row_end": 299,
+        "col_start": 350,
+        "col_end": 399,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.907644,
+              8.104842
+            ],
+            [
+              82.361394,
+              8.10358
+            ],
+            [
+              82.362957,
+              8.555721
+            ],
+            [
+              81.908687,
+              8.557055
+            ],
+            [
+              81.907644,
+              8.104842
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_05_08",
+        "srow": 5,
+        "scol": 8,
+        "row_start": 250,
+        "row_end": 299,
+        "col_start": 400,
+        "col_end": 434,
+        "cell_count": 1750
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              82.361394,
+              8.10358
+            ],
+            [
+              82.678968,
+              8.102396
+            ],
+            [
+              82.680896,
+              8.55447
+            ],
+            [
+              82.362957,
+              8.555721
+            ],
+            [
+              82.361394,
+              8.10358
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_06_00",
+        "srow": 6,
+        "scol": 0,
+        "row_start": 300,
+        "row_end": 349,
+        "col_start": 0,
+        "col_end": 49,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.728796,
+              8.551455
+            ],
+            [
+              79.182861,
+              8.553854
+            ],
+            [
+              79.180659,
+              9.005885
+            ],
+            [
+              78.726045,
+              9.003357
+            ],
+            [
+              78.728796,
+              8.551455
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_06_01",
+        "srow": 6,
+        "scol": 1,
+        "row_start": 300,
+        "row_end": 349,
+        "col_start": 50,
+        "col_end": 99,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.182861,
+              8.553854
+            ],
+            [
+              79.637043,
+              8.555721
+            ],
+            [
+              79.635391,
+              9.007852
+            ],
+            [
+              79.180659,
+              9.005885
+            ],
+            [
+              79.182861,
+              8.553854
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_06_02",
+        "srow": 6,
+        "scol": 2,
+        "row_start": 300,
+        "row_end": 349,
+        "col_start": 100,
+        "col_end": 149,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.637043,
+              8.555721
+            ],
+            [
+              80.091313,
+              8.557055
+            ],
+            [
+              80.090211,
+              9.009258
+            ],
+            [
+              79.635391,
+              9.007852
+            ],
+            [
+              79.637043,
+              8.555721
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_06_03",
+        "srow": 6,
+        "scol": 3,
+        "row_start": 300,
+        "row_end": 349,
+        "col_start": 150,
+        "col_end": 199,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.091313,
+              8.557055
+            ],
+            [
+              80.545642,
+              8.557856
+            ],
+            [
+              80.545091,
+              9.010101
+            ],
+            [
+              80.090211,
+              9.009258
+            ],
+            [
+              80.091313,
+              8.557055
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_06_04",
+        "srow": 6,
+        "scol": 4,
+        "row_start": 300,
+        "row_end": 349,
+        "col_start": 200,
+        "col_end": 249,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.545642,
+              8.557856
+            ],
+            [
+              81.0,
+              8.558122
+            ],
+            [
+              81.0,
+              9.010382
+            ],
+            [
+              80.545091,
+              9.010101
+            ],
+            [
+              80.545642,
+              8.557856
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_06_05",
+        "srow": 6,
+        "scol": 5,
+        "row_start": 300,
+        "row_end": 349,
+        "col_start": 250,
+        "col_end": 299,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.0,
+              8.558122
+            ],
+            [
+              81.454358,
+              8.557856
+            ],
+            [
+              81.454909,
+              9.010101
+            ],
+            [
+              81.0,
+              9.010382
+            ],
+            [
+              81.0,
+              8.558122
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_06_06",
+        "srow": 6,
+        "scol": 6,
+        "row_start": 300,
+        "row_end": 349,
+        "col_start": 300,
+        "col_end": 349,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.454358,
+              8.557856
+            ],
+            [
+              81.908687,
+              8.557055
+            ],
+            [
+              81.909789,
+              9.009258
+            ],
+            [
+              81.454909,
+              9.010101
+            ],
+            [
+              81.454358,
+              8.557856
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_06_07",
+        "srow": 6,
+        "scol": 7,
+        "row_start": 300,
+        "row_end": 349,
+        "col_start": 350,
+        "col_end": 399,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.908687,
+              8.557055
+            ],
+            [
+              82.362957,
+              8.555721
+            ],
+            [
+              82.364609,
+              9.007852
+            ],
+            [
+              81.909789,
+              9.009258
+            ],
+            [
+              81.908687,
+              8.557055
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_06_08",
+        "srow": 6,
+        "scol": 8,
+        "row_start": 300,
+        "row_end": 349,
+        "col_start": 400,
+        "col_end": 434,
+        "cell_count": 1750
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              82.362957,
+              8.555721
+            ],
+            [
+              82.680896,
+              8.55447
+            ],
+            [
+              82.682933,
+              9.006534
+            ],
+            [
+              82.364609,
+              9.007852
+            ],
+            [
+              82.362957,
+              8.555721
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_07_00",
+        "srow": 7,
+        "scol": 0,
+        "row_start": 350,
+        "row_end": 399,
+        "col_start": 0,
+        "col_end": 49,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.726045,
+              9.003357
+            ],
+            [
+              79.180659,
+              9.005885
+            ],
+            [
+              79.178339,
+              9.457904
+            ],
+            [
+              78.723146,
+              9.455247
+            ],
+            [
+              78.726045,
+              9.003357
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_07_01",
+        "srow": 7,
+        "scol": 1,
+        "row_start": 350,
+        "row_end": 399,
+        "col_start": 50,
+        "col_end": 99,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.180659,
+              9.005885
+            ],
+            [
+              79.635391,
+              9.007852
+            ],
+            [
+              79.63365,
+              9.459972
+            ],
+            [
+              79.178339,
+              9.457904
+            ],
+            [
+              79.180659,
+              9.005885
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_07_02",
+        "srow": 7,
+        "scol": 2,
+        "row_start": 350,
+        "row_end": 399,
+        "col_start": 100,
+        "col_end": 149,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.635391,
+              9.007852
+            ],
+            [
+              80.090211,
+              9.009258
+            ],
+            [
+              80.08905,
+              9.461449
+            ],
+            [
+              79.63365,
+              9.459972
+            ],
+            [
+              79.635391,
+              9.007852
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_07_03",
+        "srow": 7,
+        "scol": 3,
+        "row_start": 350,
+        "row_end": 399,
+        "col_start": 150,
+        "col_end": 199,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.090211,
+              9.009258
+            ],
+            [
+              80.545091,
+              9.010101
+            ],
+            [
+              80.54451,
+              9.462335
+            ],
+            [
+              80.08905,
+              9.461449
+            ],
+            [
+              80.090211,
+              9.009258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_07_04",
+        "srow": 7,
+        "scol": 4,
+        "row_start": 350,
+        "row_end": 399,
+        "col_start": 200,
+        "col_end": 249,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.545091,
+              9.010101
+            ],
+            [
+              81.0,
+              9.010382
+            ],
+            [
+              81.0,
+              9.462631
+            ],
+            [
+              80.54451,
+              9.462335
+            ],
+            [
+              80.545091,
+              9.010101
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_07_05",
+        "srow": 7,
+        "scol": 5,
+        "row_start": 350,
+        "row_end": 399,
+        "col_start": 250,
+        "col_end": 299,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.0,
+              9.010382
+            ],
+            [
+              81.454909,
+              9.010101
+            ],
+            [
+              81.45549,
+              9.462335
+            ],
+            [
+              81.0,
+              9.462631
+            ],
+            [
+              81.0,
+              9.010382
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_07_06",
+        "srow": 7,
+        "scol": 6,
+        "row_start": 350,
+        "row_end": 399,
+        "col_start": 300,
+        "col_end": 349,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.454909,
+              9.010101
+            ],
+            [
+              81.909789,
+              9.009258
+            ],
+            [
+              81.91095,
+              9.461449
+            ],
+            [
+              81.45549,
+              9.462335
+            ],
+            [
+              81.454909,
+              9.010101
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_07_07",
+        "srow": 7,
+        "scol": 7,
+        "row_start": 350,
+        "row_end": 399,
+        "col_start": 350,
+        "col_end": 399,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.909789,
+              9.009258
+            ],
+            [
+              82.364609,
+              9.007852
+            ],
+            [
+              82.36635,
+              9.459972
+            ],
+            [
+              81.91095,
+              9.461449
+            ],
+            [
+              81.909789,
+              9.009258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_07_08",
+        "srow": 7,
+        "scol": 8,
+        "row_start": 350,
+        "row_end": 399,
+        "col_start": 400,
+        "col_end": 434,
+        "cell_count": 1750
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              82.364609,
+              9.007852
+            ],
+            [
+              82.682933,
+              9.006534
+            ],
+            [
+              82.685079,
+              9.458586
+            ],
+            [
+              82.36635,
+              9.459972
+            ],
+            [
+              82.364609,
+              9.007852
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_08_00",
+        "srow": 8,
+        "scol": 0,
+        "row_start": 400,
+        "row_end": 449,
+        "col_start": 0,
+        "col_end": 49,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.723146,
+              9.455247
+            ],
+            [
+              79.178339,
+              9.457904
+            ],
+            [
+              79.1759,
+              9.909911
+            ],
+            [
+              78.720099,
+              9.907125
+            ],
+            [
+              78.723146,
+              9.455247
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_08_01",
+        "srow": 8,
+        "scol": 1,
+        "row_start": 400,
+        "row_end": 449,
+        "col_start": 50,
+        "col_end": 99,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.178339,
+              9.457904
+            ],
+            [
+              79.63365,
+              9.459972
+            ],
+            [
+              79.63182,
+              9.912079
+            ],
+            [
+              79.1759,
+              9.909911
+            ],
+            [
+              79.178339,
+              9.457904
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_08_02",
+        "srow": 8,
+        "scol": 2,
+        "row_start": 400,
+        "row_end": 449,
+        "col_start": 100,
+        "col_end": 149,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.63365,
+              9.459972
+            ],
+            [
+              80.08905,
+              9.461449
+            ],
+            [
+              80.08783,
+              9.913628
+            ],
+            [
+              79.63182,
+              9.912079
+            ],
+            [
+              79.63365,
+              9.459972
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_08_03",
+        "srow": 8,
+        "scol": 3,
+        "row_start": 400,
+        "row_end": 449,
+        "col_start": 150,
+        "col_end": 199,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.08905,
+              9.461449
+            ],
+            [
+              80.54451,
+              9.462335
+            ],
+            [
+              80.5439,
+              9.914558
+            ],
+            [
+              80.08783,
+              9.913628
+            ],
+            [
+              80.08905,
+              9.461449
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_08_04",
+        "srow": 8,
+        "scol": 4,
+        "row_start": 400,
+        "row_end": 449,
+        "col_start": 200,
+        "col_end": 249,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.54451,
+              9.462335
+            ],
+            [
+              81.0,
+              9.462631
+            ],
+            [
+              81.0,
+              9.914868
+            ],
+            [
+              80.5439,
+              9.914558
+            ],
+            [
+              80.54451,
+              9.462335
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_08_05",
+        "srow": 8,
+        "scol": 5,
+        "row_start": 400,
+        "row_end": 449,
+        "col_start": 250,
+        "col_end": 299,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.0,
+              9.462631
+            ],
+            [
+              81.45549,
+              9.462335
+            ],
+            [
+              81.4561,
+              9.914558
+            ],
+            [
+              81.0,
+              9.914868
+            ],
+            [
+              81.0,
+              9.462631
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_08_06",
+        "srow": 8,
+        "scol": 6,
+        "row_start": 400,
+        "row_end": 449,
+        "col_start": 300,
+        "col_end": 349,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.45549,
+              9.462335
+            ],
+            [
+              81.91095,
+              9.461449
+            ],
+            [
+              81.91217,
+              9.913628
+            ],
+            [
+              81.4561,
+              9.914558
+            ],
+            [
+              81.45549,
+              9.462335
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_08_07",
+        "srow": 8,
+        "scol": 7,
+        "row_start": 400,
+        "row_end": 449,
+        "col_start": 350,
+        "col_end": 399,
+        "cell_count": 2500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              81.91095,
+              9.461449
+            ],
+            [
+              82.36635,
+              9.459972
+            ],
+            [
+              82.36818,
+              9.912079
+            ],
+            [
+              81.91217,
+              9.913628
+            ],
+            [
+              81.91095,
+              9.461449
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sector_id": "S_08_08",
+        "srow": 8,
+        "scol": 8,
+        "row_start": 400,
+        "row_end": 449,
+        "col_start": 400,
+        "col_end": 434,
+        "cell_count": 1750
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              82.36635,
+              9.459972
+            ],
+            [
+              82.685079,
+              9.458586
+            ],
+            [
+              82.687335,
+              9.910626
+            ],
+            [
+              82.36818,
+              9.912079
+            ],
+            [
+              82.36635,
+              9.459972
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
