@@ -2,8 +2,40 @@
 
 Free, open, community-driven Sri Lanka scenery project (`dinidu-scenery-srilanka`) built around a deterministic **435 km × 450 km (195,750 × 1 km² cells)** spatial reference grid and a **living Standards Registry** for step-by-step AI-assisted and human authoring.
 
-> **For Pilots (1-Click Windows Installer & Auto-Updater):**
-> Download **[SriLankaSceneryInstaller.exe](https://github.com/dinidudea/msfs-sri-lanka-updater/releases/latest/download/SriLankaSceneryInstaller.exe)** from **[dinidudea/msfs-sri-lanka-updater](https://github.com/dinidudea/msfs-sri-lanka-updater)** — tick the Sri Lanka scenery packs you want, click Install, and optionally enable **Start on Boot** for update notifications.
+---
+
+## Installation (MSFS 2020 & MSFS 2024)
+
+### Option 1 — 1-Click Native Windows Installer & Auto-Updater (Recommended)
+
+Download **[SriLankaSceneryInstaller.exe](https://github.com/dinidudea/msfs-sri-lanka-updater/releases/latest/download/SriLankaSceneryInstaller.exe)** from **[dinidudea/msfs-sri-lanka-updater](https://github.com/dinidudea/msfs-sri-lanka-updater)** and double-click it:
+
+- **Native Windows 11/10 (.NET 8 WPF) App:** Zero prerequisites (no Python or admin rights needed), matching your Windows Light/Dark theme and Mica backdrop.
+- **Dynamic Tick-Box Catalog:** Automatically pulls the live asset list from [`catalog.json`](catalog.json) so you can pick which scenery packs to install or update.
+- **Auto-Detects MSFS 2020 & MSFS 2024:** Finds Steam and MS Store `Community` folders automatically, plus supports custom / MSFS Addons Linker folders.
+- **Optional Start-on-Boot Notifications:** Quietly checks for new scenery packs or updates on startup and alerts you via Windows tray notifications.
+
+> **Windows SmartScreen Notice:**
+> While open-source Authenticode signing ([SignPath Foundation](https://github.com/dinidudea/msfs-sri-lanka-updater/blob/main/CODE_SIGNING_POLICY.md)) and SmartScreen reputation are completing, Windows may display *"Windows protected your PC"* or *"Unknown Publisher"* when you download a new release:
+> 1. Click **More info**.
+> 2. Click **Run anyway**.
+>
+> You can verify the `.exe` checksum against `SriLankaSceneryInstaller.exe.sha256` on the [latest updater release](https://github.com/dinidudea/msfs-sri-lanka-updater/releases/latest) in PowerShell (`Get-FileHash .\SriLankaSceneryInstaller.exe -Algorithm SHA256`).
+
+### Option 2 — Manual Zip Install
+
+1. Download `dinidu-scenery-srilanka-v0.zip` from **[Latest Scenery Release](https://github.com/dinidudea/msfs-sri-lanka-scenery/releases/latest)**.
+2. Extract the `dinidu-scenery-srilanka/` folder directly into your MSFS 2020 or MSFS 2024 `Community` folder.
+
+---
+
+## Published Scenery Coverage
+
+| Region / Landmark | Version | Pack Size | Grid Cells | Sim Compatibility | Highlights |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Barberyn Island (Beruwala Lighthouse)** | `v0` | ~20.9 MB | `LK_R068_C135`, `LK_R068_C136` | MSFS 2020, MSFS 2024 | 34 m Barberyn Island Lighthouse with `Fl W 20s` rotating/flashing beacon, 7 colonial/landing buildings, stone jetty, vegetation & terrain polygons, and ZL20 aerial imagery |
+
+See [`catalog.json`](catalog.json) and [`grid/active_cells.json`](grid/active_cells.json) for machine-readable release and cell metadata.
 
 ---
 
@@ -11,9 +43,24 @@ Free, open, community-driven Sri Lanka scenery project (`dinidu-scenery-srilanka
 
 - **435 × 450 km UTM Zone 44N Grid (`EPSG:32644`)**: Every square kilometer across Sri Lanka and surrounding coastal waters has a unique, deterministic cell ID (`LK_R000_C000` through `LK_R449_C434`) grouped into `9 × 9` macro-sectors (`50 × 50 km`, `S_00_00`..`S_08_08`).
 - **On-Demand Materialization**: Instead of cluttering Git with 195,750 empty folders, cells exist mathematically in `grid/grid_spec.json` and a local SQLite index (`grid/.cache/cells_195750.sqlite`) and are materialized into `msfs-project/PackageSources/` only when built.
-- **Living Standards Workflow**: Every scenery feature type (airports, roads/rail, landmarks, chaityas, tanks/wewas, aerials, DEM) follows an explicit standard in `standards/registry.json`. Any agent working in this repo stops to confirm/define missing or draft standards with the maintainer before generating scenery assets.
+- **Living Standards Workflow**: Every scenery feature type (`airports`, `roads-and-rail`, `landmarks-and-pois`, `lighthouses`, `aerial-imagery`, `terrain-and-dem`, `vegetation-and-water`, etc.) follows an explicit standard in `standards/registry.json`. Any agent working in this repo stops at the Standards Gate to confirm/define missing or draft standards with the maintainer before generating scenery assets.
 - **MSFS 2020 & MSFS 2024 Compatibility**: Designed from day one for dual-sim operation (`snapToGround="TRUE"` AGL placement, multi-tier LODs, ZL19–20 aerial priority, and clean `PackageSources` ready for native MSFS 2024 SDK compilation).
 - **Single Unified Community Package**: Ships as `dinidu-scenery-srilanka` so users drop one package into `Community` (or use the auto-updater).
+
+---
+
+## Standards Registry Status
+
+| Standard ID | Feature Scope | Status | Version | Document |
+| :--- | :--- | :--- | :--- | :--- |
+| `msfs-compatibility` | MSFS 2020 & MSFS 2024 dual-sim rules | **approved** | `1.0.0` | [standards/msfs-compatibility.md](standards/msfs-compatibility.md) |
+| `lighthouses` | Lighthouses & maritime navigation aids | **approved** | `1.0.0` | [standards/lighthouses.md](standards/lighthouses.md) |
+| `landmarks-and-pois` | Custom 3D landmarks, POIs & buildings | **approved** | `1.0.0` | [standards/landmarks-and-pois.md](standards/landmarks-and-pois.md) |
+| `aerial-imagery` | Custom aerial & satellite orthophotos (`.cgl`) | **approved** | `1.0.0` | [standards/aerial-imagery.md](standards/aerial-imagery.md) |
+| `terrain-and-dem` | Elevation mesh (DEM), coastlines & terraforming | **approved** | `1.0.0` | [standards/terrain-and-dem.md](standards/terrain-and-dem.md) |
+| `vegetation-and-water` | Biomes, vegetation, tanks/wewas & water masks | **approved** | `1.0.0` | [standards/vegetation-and-water.md](standards/vegetation-and-water.md) |
+| `airports` | Airports, airstrips, helipads & seaplane bases | *draft* | `0.1.0` | [standards/airports.md](standards/airports.md) |
+| `roads-and-rail` | Roads, expressways, bridges & railways | *draft* | `0.1.0` | [standards/roads-and-rail.md](standards/roads-and-rail.md) |
 
 ---
 
@@ -22,6 +69,7 @@ Free, open, community-driven Sri Lanka scenery project (`dinidu-scenery-srilanka
 ```text
 ├── AGENTS.md                   # Harness-agnostic workflow & Standards Gate protocol
 ├── CLAUDE.md                   # Pointer to AGENTS.md
+├── catalog.json                # Live scenery pack catalog consumed by the auto-updater
 ├── grid/
 │   ├── grid_spec.json          # 435x450 UTM 44N grid definition
 │   ├── sectors.geojson         # 81 macro-sectors (50x50 km) in WGS84 GeoJSON
@@ -34,7 +82,7 @@ Free, open, community-driven Sri Lanka scenery project (`dinidu-scenery-srilanka
 ├── msfs-project/
 │   ├── dinidu-scenery-srilanka.xml
 │   ├── PackageDefinitions/dinidu-scenery-srilanka.xml
-│   └── PackageSources/         # Scenery sources (empty scaffold until cells built)
+│   └── PackageSources/         # Authored scenery cell sources (populated on demand)
 ├── tools/
 │   ├── grid/                   # Projection, grid math, DB generator & lookup CLI
 │   ├── build/                  # MSFS SDK check, package build & local deploy scripts
@@ -60,7 +108,7 @@ Free, open, community-driven Sri Lanka scenery project (`dinidu-scenery-srilanka
    ```powershell
    python -m unittest discover -s tests -v
    ```
-4. **Build & test locally in MSFS 2020 / 2024 (once SDK is installed and assets exist):**
+4. **Build & test locally in MSFS 2020 / 2024:**
    ```powershell
    powershell -ExecutionPolicy Bypass -File tools/build/build_package.ps1
    powershell -ExecutionPolicy Bypass -File tools/build/deploy_local.ps1 -Sim 2020 -Mode Link
