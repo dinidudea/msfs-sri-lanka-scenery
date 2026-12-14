@@ -29,13 +29,16 @@ Download **[SriLankaSceneryInstaller.exe](https://github.com/dinidudea/msfs-sri-
 
 ---
 
-## Published Scenery Coverage
+## Locations List & Showcase
 
-| Region / Landmark | Version | Pack Size | Grid Cells | Sim Compatibility | Highlights |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Barberyn Island (Beruwala Lighthouse)** | `v0` | ~20.9 MB | `LK_R068_C135`, `LK_R068_C136` | MSFS 2020, MSFS 2024 | 34 m Barberyn Island Lighthouse with `Fl W 20s` rotating/flashing beacon, 7 colonial/landing buildings, stone jetty, vegetation & terrain polygons, and ZL20 aerial imagery |
+Browse the full growing gallery with coordinates and in-game screenshots in **[LOCATIONS.md](LOCATIONS.md)** (live machine-readable metadata in [`catalog.json`](catalog.json) and [`grid/active_cells.json`](grid/active_cells.json)).
 
-See [`catalog.json`](catalog.json) and [`grid/active_cells.json`](grid/active_cells.json) for machine-readable release and cell metadata.
+| # | Region / Landmark | Version | Pack Size | Grid Cells | Sim Compatibility | Highlights |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | **[Barberyn Island (Beruwala Lighthouse)](LOCATIONS.md#1-barberyn-island-beruwala-lighthouse)** | `v0` | ~20.9 MB | `LK_R068_C135`, `LK_R068_C136` | MSFS 2020, MSFS 2024 | 34 m Barberyn Island Lighthouse with `Fl W 20s` rotating/flashing beacon, 7 colonial/landing buildings, stone jetty, vegetation & terrain polygons, and ZL20 aerial imagery |
+
+![Barberyn Island (Beruwala Lighthouse) in MSFS](docs/screenshots/barberyn-island.jpg)
+*Barberyn Island (`v0`) seen in Microsoft Flight Simulator — 34 m Beruwala Lighthouse, colonial compound, coastal palms/foliage, and ZL20 shallow reef aerial imagery.*
 
 ---
 
@@ -69,7 +72,10 @@ See [`catalog.json`](catalog.json) and [`grid/active_cells.json`](grid/active_ce
 ```text
 ├── AGENTS.md                   # Harness-agnostic workflow & Standards Gate protocol
 ├── CLAUDE.md                   # Pointer to AGENTS.md
+├── LOCATIONS.md                # Authored locations index & screenshot gallery
 ├── catalog.json                # Live scenery pack catalog consumed by the auto-updater
+├── docs/
+│   └── screenshots/            # In-game MSFS showcase screenshots
 ├── grid/
 │   ├── grid_spec.json          # 435x450 UTM 44N grid definition
 │   ├── sectors.geojson         # 81 macro-sectors (50x50 km) in WGS84 GeoJSON
