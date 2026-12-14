@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_updated_at": "2026-12-14T08:02:20+00:00",
+  "scenery_repo": "dinidudea/msfs-sri-lanka-scenery",
+  "assets": [
+    {
+      "id": "dinidu-scenery-srilanka",
+      "name": "Sri Lanka Core Scenery Pack — Barberyn Island (Beruwala Lighthouse)",
+      "category": "Core Scenery",
+      "description": "34m Barberyn Island Lighthouse with Fl W 20s rotating/flashing beacon, 7 colonial/landing buildings, stone jetty, vegetation/terrain polygons, and ZL20 aerial imagery.",
+      "cells": [
+        "LK_R068_C135",
+        "LK_R068_C136"
+      ],
+      "locations": [
+        "Barberyn Island (Beruwala Lighthouse)"
+      ],
+      "sim_compatibility": [
+        "msfs2020",
+        "msfs2024"
+      ],
+      "release_tag": "v0",
+      "version": "0",
+      "asset_name": "dinidu-scenery-srilanka-v0.zip",
+      "download_url": "https://github.com/dinidudea/msfs-sri-lanka-scenery/releases/download/v0/dinidu-scenery-srilanka-v0.zip",
+      "sha256": "a2edd2d7c85e1509b98e9f2dbdacae7f174ef19319e4b71927c109322e02eb25",
+      "size_bytes": 21935678,
+      "default_selected": true
+    }
+  ]
+}

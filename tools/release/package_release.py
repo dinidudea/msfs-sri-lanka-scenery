@@ -86,6 +86,55 @@ def package_release(
     return manifest
 
 
+def update_catalog(
+    catalog_path: Path,
+    manifest: dict[str, Any],
+    name: str = "Sri Lanka Core Scenery Pack",
+    category: str = "Core Scenery",
+    description: str = "",
+    active_cells_path: Path = ACTIVE_CELLS_PATH,
+) -> dict[str, Any]:
+    """Upsert an asset entry in catalog.json while preserving existing entries."""
+    if catalog_path.is_file():
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+    else:
+        catalog = {
+            "schema_version": "1.0.0",
+            "catalog_updated_at": "",
+            "scenery_repo": GITHUB_REPO,
+            "assets": [],
+        }
+
+    cells: list[str] = []
+    if active_cells_path.is_file():
+        active = json.loads(active_cells_path.read_text(encoding="utf-8"))
+        cells = sorted(active.get("cells", {}).keys())
+
+    pkg_id = manifest["package_id"]
+    entry = {
+        "id": pkg_id,
+        "name": name,
+        "category": category,
+        "description": description or manifest.get("changelog", ""),
+        "cells": cells,
+        "sim_compatibility": manifest.get("sim_compatibility", ["msfs2020", "msfs2024"]),
+        "release_tag": f"v{manifest['version']}",
+        "version": manifest["version"],
+        "asset_name": manifest["asset_name"],
+        "download_url": manifest["download_url"],
+        "sha256": manifest["sha256"],
+        "size_bytes": manifest["size_bytes"],
+        "default_selected": True,
+    }
+
+    assets = [a for a in catalog.get("assets", []) if a.get("id") != pkg_id]
+    assets.insert(0, entry)
+    catalog["assets"] = assets
+    catalog["catalog_updated_at"] = datetime.now(timezone.utc).isoformat()
+    catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")
+    return catalog
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Package built Sri Lanka MSFS scenery for release.")
     parser.add_argument("--version", required=True, help="Semantic version, e.g. 0.1.0")

@@ -13,10 +13,19 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from tools.release.package_release import compute_sha256, package_release
+from tools.release.package_release import compute_sha256, package_release, update_catalog
 
 
 class TestReleasePackaging(unittest.TestCase):
+    def test_catalog_json_valid(self) -> None:
+        catalog_path = REPO_ROOT / "catalog.json"
+        self.assertTrue(catalog_path.is_file())
+        data = json.loads(catalog_path.read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(data["assets"]), 1)
+        required = {"id", "name", "version", "download_url", "sha256", "size_bytes", "sim_compatibility"}
+        for asset in data["assets"]:
+            self.assertTrue(required.issubset(asset.keys()))
+
     def test_package_release_creates_zip_and_manifest(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             tmp_path = Path(tmp)
@@ -49,6 +58,11 @@ class TestReleasePackaging(unittest.TestCase):
                 self.assertIn("dinidu-scenery-srilanka/manifest.json", names)
                 self.assertIn("dinidu-scenery-srilanka/layout.json", names)
                 self.assertIn("dinidu-scenery-srilanka/ContentInfo/info.txt", names)
+
+            cat_path = tmp_path / "catalog.json"
+            cat = update_catalog(cat_path, manifest, name="Test Pack", description="Desc")
+            self.assertEqual(cat["assets"][0]["version"], "0.1.0")
+            self.assertEqual(cat["assets"][0]["sha256"], manifest["sha256"])
 
 
 if __name__ == "__main__":

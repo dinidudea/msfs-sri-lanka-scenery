@@ -2,8 +2,8 @@
 
 Free, open, community-driven Sri Lanka scenery project (`dinidu-scenery-srilanka`) built around a deterministic **435 km × 450 km (195,750 × 1 km² cells)** spatial reference grid and a **living Standards Registry** for step-by-step AI-assisted and human authoring.
 
-> **Looking to install or auto-update the scenery?**
-> Use the companion auto-updater repository: **[dinidudea/msfs-sri-lanka-updater](https://github.com/dinidudea/msfs-sri-lanka-updater)**
+> **For Pilots (1-Click Windows Installer & Auto-Updater):**
+> Download **[SriLankaSceneryInstaller.exe](https://github.com/dinidudea/msfs-sri-lanka-updater/releases/latest/download/SriLankaSceneryInstaller.exe)** from **[dinidudea/msfs-sri-lanka-updater](https://github.com/dinidudea/msfs-sri-lanka-updater)** — tick the Sri Lanka scenery packs you want, click Install, and optionally enable **Start on Boot** for update notifications.
 
 ---
 
